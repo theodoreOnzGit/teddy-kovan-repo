@@ -1,0 +1,23 @@
+schema_version = 1
+id = "nureg-1520-rev2"
+kind = "paper"
+
+[source]
+access = "open"
+storage = "local"
+pdf = "../../../literature/standard-corpus/kovan-standard-open-corpus/nrc/nureg-1520-rev2-2015.pdf"
+corpus = "nureg-1520-rev2"
+
+[classification]
+topics = [
+    "03-management",
+    "06-safeguards",
+    "07-regulatory-framework",
+    "08-radiation-protection",
+    "13-environmental-protection",
+    "14-emergency-planning",
+    "15-nuclear-security",
+    "16-nuclear-fuel-cycle",
+    "17-radioactive-waste-management",
+    "18-industrial-involvement",
+]

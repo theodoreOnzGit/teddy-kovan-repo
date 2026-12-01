@@ -1,0 +1,12 @@
+# kovan bookmarks of github:theodoreOnzGit. Written by kovan's Bookmarks menu (GitHub #1210).
+format = 1
+user = "github:theodoreOnzGit"
+
+[[bookmark]]
+name = "Code Review: Majorant"
+
+[bookmark.target]
+kind = "function"
+workspace = "/home/teddy0/Documents/research/outram-park-backend"
+id = "crates/outram-mc-libs/src/physics/delta_tracking/majorant.rs::Majorant"
+name = "Majorant"

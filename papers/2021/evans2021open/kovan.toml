@@ -1,0 +1,12 @@
+schema_version = 1
+id = "evans2021open"
+kind = "paper"
+
+[source]
+access = "open"
+storage = "local"
+pdf = "../../../literature/open-corpus/theodore-open-corpus/evans2021open.pdf"
+repo = "open"
+
+[classification]
+topics = ["unsorted"]
