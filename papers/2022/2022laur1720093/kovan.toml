@@ -11,4 +11,5 @@ pdf = "../../../literature/open-corpus/theodore-open-corpus/2022laur1720093.pdf"
 topics = [
     "nuclear-engineering/scientific-computing/codes/njoy",
     "nuclear-engineering/nuclear-data",
+    "nuclear-engineering/scientific-computing/codes/njoy/2016",
 ]

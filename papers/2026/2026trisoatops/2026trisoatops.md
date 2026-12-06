@@ -619,7 +619,7 @@ Coolant has a balance equation, single node
 id = "annotation-p11-graphite-has-a-balance-equation-single-node"
 kind = "annotation"
 created = "2026-10-29T08:25:06Z"
-modified = "2026-10-29T08:25:06Z"
+modified = "2026-12-06T04:51:59Z"
 
 [source]
 page = 11
@@ -632,7 +632,6 @@ region = [
 ```
 
 Graphite has a balance equation, single node
-
 # Annotation (p12) — HPS has also some balanace equation, single node
 
 ```toml

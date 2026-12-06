@@ -1,0 +1,22 @@
+schema_version = 1
+id = "la-ur-17-20093"
+kind = "paper"
+
+[source]
+access = "open"
+storage = "local"
+pdf = "../../../literature/standard-corpus/kovan-standard-open-corpus/lanl/2022laur1720093.pdf"
+corpus = "la-ur-17-20093"
+
+[classification]
+topics = [
+    "02-nuclear-safety/nuclear-design/nuclear-data-processing",
+    "02-nuclear-safety/nuclear-design/nuclear-data-processing/resonance-reconstruction",
+    "02-nuclear-safety/nuclear-design/nuclear-data-processing/doppler-broadening",
+    "02-nuclear-safety/nuclear-design/nuclear-data-processing/unresolved-resonance-probability-tables",
+    "02-nuclear-safety/nuclear-design/nuclear-data-processing/thermal-scattering",
+    "02-nuclear-safety/nuclear-design/nuclear-data-processing/ace-library-generation",
+    "02-nuclear-safety/nuclear-design/nuclear-data-processing/multigroup-data-generation",
+    "02-nuclear-safety/nuclear-design/nuclear-data-processing/nuclear-data-covariances",
+    "02-nuclear-safety/nuclear-design/nuclear-data-processing/heating-and-damage",
+]

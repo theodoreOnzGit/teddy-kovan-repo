@@ -715,3 +715,18 @@ source = "artifact:kabach2021intercomparison#annotation-p2-njoy21-and-necp-atlas
 target = "collection:nuclear-engineering/scientific-computing/codes/necp-atlas"
 kind = "related_to"
 ```
+
+# relation: artifact:la-ur-17-20093#annotation-p17-reconr-convert-endf-continuous-into-discrete-pointwise related_to collection:nuclear-engineering/scientific-computing/codes/njoy/2016/reconr
+
+```toml
+[kovan]
+id = "b1aa1cf625ee"
+kind = "relation"
+created = "2026-12-06T04:54:55Z"
+modified = "2026-12-06T04:54:55Z"
+
+[relation]
+source = "artifact:la-ur-17-20093#annotation-p17-reconr-convert-endf-continuous-into-discrete-pointwise"
+target = "collection:nuclear-engineering/scientific-computing/codes/njoy/2016/reconr"
+kind = "related_to"
+```
