@@ -338,13 +338,11 @@ MT4 stands for total inelastic, with MT51-90 describing the various excitination
 # Annotation (p124) — MT=18, total fission, 19-21 is first chance, second
 
 ```toml
-connections = ["45ddd40851ec"]
-
 [kovan]
 id = "annotation-p124-mt-18-total-fission-19-21-is-first-chance-second"
 kind = "annotation"
 created = "2026-12-11T08:53:12Z"
-modified = "2026-12-11T08:53:47Z"
+modified = "2026-12-11T08:53:12Z"
 
 [source]
 page = 124
@@ -359,3 +357,27 @@ region = [
 MT=18, total fission, 19-21 is first chance, second chance and third chance fission, 
 MT 38 is fourth chance fission.
 MT=18 is the full sum of all these
+
+# Annotation (p125) — charged particle (MT600-849) (n,p), (n,d), (n,alpha), (n,T), (n,
+
+```toml
+connections = ["2ef95901ffea"]
+
+[kovan]
+id = "annotation-p125-charged-particle-mt600-849-n-p-n-d-n-alpha-n-t-n"
+kind = "annotation"
+created = "2026-12-11T08:55:47Z"
+modified = "2026-12-11T08:55:53Z"
+
+[source]
+page = 125
+region = [
+    0.09447535127401352,
+    0.10537876933813095,
+    0.9068736433982849,
+    0.28465068340301514,
+]
+```
+
+charged particle (MT600-849) 
+(n,p), (n,d), (n,alpha), (n,T), (n, 3He) etc.

@@ -985,3 +985,18 @@ source = "artifact:2018csewg#annotation-p124-mt-18-total-fission-19-21-is-first-
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt18-fission-sum-of-first-second-third"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p125-charged-particle-mt600-849-n-p-n-d-n-alpha-n-t-n related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt600-849-charged-particle
+
+```toml
+[kovan]
+id = "2ef95901ffea"
+kind = "relation"
+created = "2026-12-11T08:55:53Z"
+modified = "2026-12-11T08:55:53Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p125-charged-particle-mt600-849-n-p-n-d-n-alpha-n-t-n"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt600-849-charged-particle"
+kind = "related_to"
+```
