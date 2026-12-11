@@ -1000,3 +1000,33 @@ source = "artifact:2018csewg#annotation-p125-charged-particle-mt600-849-n-p-n-d-
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt600-849-charged-particle"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#table-14 related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types
+
+```toml
+[kovan]
+id = "98b66ba31491"
+kind = "relation"
+created = "2026-12-11T09:01:38Z"
+modified = "2026-12-11T09:01:38Z"
+
+[relation]
+source = "artifact:2018csewg#table-14"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types"
+kind = "related_to"
+```
+
+# relation: artifact:2018csewg#annotation-p37-mt102-absorption-or-radiative-capture related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt102-absorption-radiative-capture
+
+```toml
+[kovan]
+id = "e27db269f22f"
+kind = "relation"
+created = "2026-12-11T09:02:37Z"
+modified = "2026-12-11T09:02:37Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p37-mt102-absorption-or-radiative-capture"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt102-absorption-radiative-capture"
+kind = "related_to"
+```

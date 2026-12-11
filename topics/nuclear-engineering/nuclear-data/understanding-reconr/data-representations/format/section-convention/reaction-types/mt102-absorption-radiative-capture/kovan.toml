@@ -1,0 +1,4 @@
+schema_version = 1
+id = "mt102-absorption-radiative-capture"
+kind = "topic"
+name = "MT102 absorption (radiative capture)"

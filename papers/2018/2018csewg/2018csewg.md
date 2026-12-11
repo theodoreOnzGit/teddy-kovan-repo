@@ -10,6 +10,79 @@ modified = "2026-12-11T06:55:14Z"
 
 ## Summary
 
+# Annotation (p37) — MT102 Absorption or radiative capture
+
+```toml
+connections = ["e27db269f22f"]
+
+[kovan]
+id = "annotation-p37-mt102-absorption-or-radiative-capture"
+kind = "annotation"
+created = "2026-12-11T09:02:31Z"
+modified = "2026-12-11T09:02:37Z"
+
+[source]
+page = 37
+region = [
+    0.10042282938957214,
+    0.3972908854484558,
+    0.9437216520309448,
+    0.5771348476409912,
+]
+```
+
+MT102 Absorption or radiative capture
+# Table 14
+
+```toml
+[kovan]
+id = "table-14"
+kind = "digitised_table"
+created = "2026-12-11T09:01:08Z"
+modified = "2026-12-11T09:01:08Z"
+
+[source]
+page = 40
+region = [
+    0.08952737599611282,
+    0.08303005248308182,
+    0.9514803290367126,
+    0.4528554379940033,
+]
+
+[extraction]
+method = "pdf_native"
+figure = "Table 14"
+digitised_by = "teddy0 via kovan (gui, table grid, every value entered by hand)"
+digitised_at = "2026-12-11T09:01:08Z"
+```
+
+### start of data series
+
+### Series: Table 14
+
+```csv
+MT,SumMT,Meaning
+1,"2, 3",Total cross sections (incident neutrons onl
+3,"4-5, 11, 16-17, 22-3",Non-elastic
+,"41-42, 44-45, 152-1",
+,"156-181, 183-190,",
+,"194-196, 198-200",
+4,50-91,Total of neutron level cross sectio
+16,875-891,Two-neutron emission cross sectio
+18,"19-21, 38",Total fsi sion
+27,"18, 101",Total absorption
+101,"102-117, 155, 182",Neutron disappearance
+,"191-193, 197",
+103,600-649,"Total of proton level cross sections (z,p)"
+104,650-699,"Total of deuteron level cross sections (z,d)"
+105,700-749,"Total of triton level cross sections (z,t)"
+106,750-799,"Total of  ^3 He level cross sections (z, ^3 He)"
+107,800-849,"Total of alpha level cross sections (z,α)"
+```
+
+### end of series
+
 # Annotation (p46) — ENDF uses 80 chacter punchcard format due to
 
 ```toml
@@ -361,13 +434,11 @@ MT=18 is the full sum of all these
 # Annotation (p125) — charged particle (MT600-849) (n,p), (n,d), (n,alpha), (n,T), (n,
 
 ```toml
-connections = ["2ef95901ffea"]
-
 [kovan]
 id = "annotation-p125-charged-particle-mt600-849-n-p-n-d-n-alpha-n-t-n"
 kind = "annotation"
 created = "2026-12-11T08:55:47Z"
-modified = "2026-12-11T08:55:53Z"
+modified = "2026-12-11T08:55:47Z"
 
 [source]
 page = 125
