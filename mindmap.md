@@ -925,3 +925,33 @@ source = "artifact:2018csewg#annotation-p123-elastic-xs-mt2"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt2-elastic"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p123-nonelastic-xs related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt3-nonelastic-anything-besides-elastic-scattering
+
+```toml
+[kovan]
+id = "25509dd47baf"
+kind = "relation"
+created = "2026-12-11T08:20:10Z"
+modified = "2026-12-11T08:20:10Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p123-nonelastic-xs"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt3-nonelastic-anything-besides-elastic-scattering"
+kind = "related_to"
+```
+
+# relation: artifact:2018csewg#annotation-p122-shows-that-mt-3-is-total-minus-elastic supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt3-nonelastic-anything-besides-elastic-scattering
+
+```toml
+[kovan]
+id = "922e92ab175f"
+kind = "relation"
+created = "2026-12-11T08:21:22Z"
+modified = "2026-12-11T08:21:22Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p122-shows-that-mt-3-is-total-minus-elastic"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt3-nonelastic-anything-besides-elastic-scattering"
+kind = "supports"
+```

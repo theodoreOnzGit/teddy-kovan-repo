@@ -251,16 +251,36 @@ region = [
 
 MT1 total cross section
 
+# Annotation (p122) — Shows that MT=3 is total minus elastic
+
+```toml
+connections = ["922e92ab175f"]
+
+[kovan]
+id = "annotation-p122-shows-that-mt-3-is-total-minus-elastic"
+kind = "annotation"
+created = "2026-12-11T08:21:11Z"
+modified = "2026-12-11T08:21:22Z"
+
+[source]
+page = 122
+region = [
+    0.08833350241184235,
+    0.7446731328964233,
+    0.9730316400527954,
+    0.8067508339881897,
+]
+```
+
+Shows that MT=3 is total minus elastic
 # Annotation (p123) — Elastic XS MT2
 
 ```toml
-connections = ["02a46c5a86e2"]
-
 [kovan]
 id = "annotation-p123-elastic-xs-mt2"
 kind = "annotation"
 created = "2026-12-11T08:17:28Z"
-modified = "2026-12-11T08:18:12Z"
+modified = "2026-12-11T08:17:28Z"
 
 [source]
 page = 123
@@ -273,3 +293,24 @@ region = [
 ```
 
 Elastic XS MT2
+
+# Annotation (p123) — Nonelastic XS
+
+```toml
+[kovan]
+id = "annotation-p123-nonelastic-xs"
+kind = "annotation"
+created = "2026-12-11T08:20:05Z"
+modified = "2026-12-11T08:20:05Z"
+
+[source]
+page = 123
+region = [
+    0.10612868517637253,
+    0.5298787951469421,
+    0.9417852163314819,
+    0.6394423842430115,
+]
+```
+
+Nonelastic XS
