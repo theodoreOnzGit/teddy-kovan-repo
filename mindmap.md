@@ -850,3 +850,18 @@ source = "artifact:2018csewg#annotation-p118-qm-mass-difference-q-value"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/tab1/qm-mass-difference-q-value"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p118-qi-reaction-q-value-for-given-mt related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/tab1/qi-reaction-q-value-lowest-state
+
+```toml
+[kovan]
+id = "bcb74e33f626"
+kind = "relation"
+created = "2026-12-11T08:09:18Z"
+modified = "2026-12-11T08:09:18Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p118-qi-reaction-q-value-for-given-mt"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/tab1/qi-reaction-q-value-lowest-state"
+kind = "related_to"
+```

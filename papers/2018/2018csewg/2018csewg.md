@@ -148,11 +148,13 @@ First two numbers of the HEADER section
 # Annotation (p118) — QI - reaction Q value for given MT
 
 ```toml
+connections = ["bcb74e33f626"]
+
 [kovan]
 id = "annotation-p118-qi-reaction-q-value-for-given-mt"
 kind = "annotation"
 created = "2026-12-11T07:59:47Z"
-modified = "2026-12-11T07:59:47Z"
+modified = "2026-12-11T08:09:18Z"
 
 [source]
 page = 118
@@ -165,7 +167,6 @@ region = [
 ```
 
 QI - reaction Q value for given MT
-
 # Annotation (p118) — QM - Mass difference Q value
 
 ```toml
