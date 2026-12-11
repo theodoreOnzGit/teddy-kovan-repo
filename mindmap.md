@@ -805,3 +805,18 @@ source = "artifact:2018csewg#annotation-p118-filetype-mf-3-file-3-describes-reac
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetype-mf-3"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p119-shows-the-structure-of-mf-3-section related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention
+
+```toml
+[kovan]
+id = "ebf2d08d1ad3"
+kind = "relation"
+created = "2026-12-11T07:53:13Z"
+modified = "2026-12-11T07:53:13Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p119-shows-the-structure-of-mf-3-section"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention"
+kind = "related_to"
+```

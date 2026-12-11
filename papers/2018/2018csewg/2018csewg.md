@@ -105,13 +105,11 @@ For any new section, we always have a HEAD record in ENDF
 # Annotation (p118) — FileType MF=3 File 3, describes reaction cross sections
 
 ```toml
-connections = ["c81ef975e284"]
-
 [kovan]
 id = "annotation-p118-filetype-mf-3-file-3-describes-reaction-cross-sections"
 kind = "annotation"
 created = "2026-12-11T07:47:45Z"
-modified = "2026-12-11T07:47:56Z"
+modified = "2026-12-11T07:47:45Z"
 
 [source]
 page = 118
@@ -124,3 +122,26 @@ region = [
 ```
 
 FileType MF=3 File 3, describes reaction cross sections
+
+# Annotation (p119) — Shows the structure of MF=3 section
+
+```toml
+connections = ["ebf2d08d1ad3"]
+
+[kovan]
+id = "annotation-p119-shows-the-structure-of-mf-3-section"
+kind = "annotation"
+created = "2026-12-11T07:52:01Z"
+modified = "2026-12-11T07:53:13Z"
+
+[source]
+page = 119
+region = [
+    0.09623190760612488,
+    0.37986791133880615,
+    0.7550521492958069,
+    0.48411673307418823,
+]
+```
+
+Shows the structure of MF=3 section
