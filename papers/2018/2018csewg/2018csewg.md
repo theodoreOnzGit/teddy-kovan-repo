@@ -13,11 +13,13 @@ modified = "2026-12-11T06:55:14Z"
 # Annotation (p46) — ENDF uses 80 chacter punchcard format due to
 
 ```toml
+connections = ["0fd059cab681"]
+
 [kovan]
 id = "annotation-p46-endf-uses-80-chacter-punchcard-format-due-to"
 kind = "annotation"
 created = "2026-12-11T06:57:36Z"
-modified = "2026-12-11T06:58:59Z"
+modified = "2026-12-11T07:11:05Z"
 
 [source]
 page = 46
@@ -30,17 +32,14 @@ region = [
 ```
 
 ENDF uses 80 chacter punchcard format due to the old magnetic tape format
-
 # Annotation (p47) — shows that 1-66 are for content, 67-70 are
 
 ```toml
-connections = ["77312e4d724b"]
-
 [kovan]
 id = "annotation-p47-shows-that-1-66-are-for-content-67-70-are"
 kind = "annotation"
 created = "2026-12-11T07:01:17Z"
-modified = "2026-12-11T07:05:11Z"
+modified = "2026-12-11T07:04:56Z"
 
 [source]
 page = 47
@@ -59,3 +58,26 @@ shows that 1-66 are for content,
 76-80 for NS (record sequence number, just like a line number of sorts)
 Note that 76-80 may be blank, so it is optional, as is 
 the case in Hydrogen-1
+
+# Annotation (p48) — Paragraph shows what endf MAT, MT and MF
+
+```toml
+connections = ["0fd059cab681"]
+
+[kovan]
+id = "annotation-p48-paragraph-shows-what-endf-mat-mt-and-mf"
+kind = "annotation"
+created = "2026-12-11T07:10:55Z"
+modified = "2026-12-11T07:11:05Z"
+
+[source]
+page = 48
+region = [
+    0.09885713458061218,
+    0.7238357663154602,
+    0.9739570021629333,
+    0.9593132734298706,
+]
+```
+
+Paragraph shows what endf MAT, MT and MF actually stands for

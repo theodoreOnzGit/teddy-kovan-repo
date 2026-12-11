@@ -760,3 +760,18 @@ source = "artifact:2018csewg#annotation-p47-shows-that-1-66-are-for-content-67-7
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/80-character"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p48-paragraph-shows-what-endf-mat-mt-and-mf related_to artifact:2018csewg#annotation-p46-endf-uses-80-chacter-punchcard-format-due-to
+
+```toml
+[kovan]
+id = "0fd059cab681"
+kind = "relation"
+created = "2026-12-11T07:11:05Z"
+modified = "2026-12-11T07:11:05Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p48-paragraph-shows-what-endf-mat-mt-and-mf"
+target = "artifact:2018csewg#annotation-p46-endf-uses-80-chacter-punchcard-format-due-to"
+kind = "related_to"
+```
