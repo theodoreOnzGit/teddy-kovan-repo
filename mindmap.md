@@ -775,3 +775,18 @@ source = "artifact:2018csewg#annotation-p48-paragraph-shows-what-endf-mat-mt-and
 target = "artifact:2018csewg#annotation-p46-endf-uses-80-chacter-punchcard-format-due-to"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p50-for-any-new-section-we-always-have-a related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-header
+
+```toml
+[kovan]
+id = "3a8f7ac868f5"
+kind = "relation"
+created = "2026-12-11T07:29:26Z"
+modified = "2026-12-11T07:29:26Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p50-for-any-new-section-we-always-have-a"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-header"
+kind = "related_to"
+```

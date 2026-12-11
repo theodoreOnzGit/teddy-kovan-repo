@@ -82,11 +82,13 @@ Paragraph shows what endf MAT, MT and MF actually stands for
 # Annotation (p50) — For any new section, we always have a
 
 ```toml
+connections = ["3a8f7ac868f5"]
+
 [kovan]
 id = "annotation-p50-for-any-new-section-we-always-have-a"
 kind = "annotation"
 created = "2026-12-11T07:18:46Z"
-modified = "2026-12-11T07:18:46Z"
+modified = "2026-12-11T07:29:26Z"
 
 [source]
 page = 50
