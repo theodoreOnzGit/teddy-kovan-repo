@@ -13,13 +13,11 @@ modified = "2026-12-11T06:55:14Z"
 # Annotation (p46) — ENDF uses 80 chacter punchcard format due to
 
 ```toml
-connections = ["0fd059cab681"]
-
 [kovan]
 id = "annotation-p46-endf-uses-80-chacter-punchcard-format-due-to"
 kind = "annotation"
 created = "2026-12-11T06:57:36Z"
-modified = "2026-12-11T07:11:05Z"
+modified = "2026-12-11T06:58:59Z"
 
 [source]
 page = 46
@@ -32,6 +30,7 @@ region = [
 ```
 
 ENDF uses 80 chacter punchcard format due to the old magnetic tape format
+
 # Annotation (p47) — shows that 1-66 are for content, 67-70 are
 
 ```toml
@@ -62,13 +61,11 @@ the case in Hydrogen-1
 # Annotation (p48) — Paragraph shows what endf MAT, MT and MF
 
 ```toml
-connections = ["0fd059cab681"]
-
 [kovan]
 id = "annotation-p48-paragraph-shows-what-endf-mat-mt-and-mf"
 kind = "annotation"
 created = "2026-12-11T07:10:55Z"
-modified = "2026-12-11T07:11:05Z"
+modified = "2026-12-11T07:10:55Z"
 
 [source]
 page = 48
@@ -81,3 +78,24 @@ region = [
 ```
 
 Paragraph shows what endf MAT, MT and MF actually stands for
+
+# Annotation (p50) — For any new section, we always have a
+
+```toml
+[kovan]
+id = "annotation-p50-for-any-new-section-we-always-have-a"
+kind = "annotation"
+created = "2026-12-11T07:18:46Z"
+modified = "2026-12-11T07:18:46Z"
+
+[source]
+page = 50
+region = [
+    0.06825140863656998,
+    0.7195547223091125,
+    0.9335123896598816,
+    0.835708737373352,
+]
+```
+
+For any new section, we always have a HEAD record in ENDF
