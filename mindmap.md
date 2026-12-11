@@ -730,3 +730,18 @@ source = "artifact:la-ur-17-20093#annotation-p17-reconr-convert-endf-continuous-
 target = "collection:nuclear-engineering/scientific-computing/codes/njoy/2016/reconr"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p46-endf-uses-80-chacter-punchcard-format-due-to related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/80-character
+
+```toml
+[kovan]
+id = "95d66106e388"
+kind = "relation"
+created = "2026-12-11T06:57:43Z"
+modified = "2026-12-11T06:57:43Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p46-endf-uses-80-chacter-punchcard-format-due-to"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/80-character"
+kind = "related_to"
+```

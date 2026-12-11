@@ -1,0 +1,12 @@
+schema_version = 1
+id = "2018csewg"
+kind = "paper"
+
+[source]
+access = "restricted"
+storage = "local"
+pdf = "../../../literature/proprietary/reports/bnl-203218-2018-inre-endf6-formats-manual.pdf"
+repo = "proprietary"
+
+[classification]
+topics = ["unsorted"]
