@@ -745,3 +745,18 @@ source = "artifact:2018csewg#annotation-p46-endf-uses-80-chacter-punchcard-forma
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/80-character"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p47-shows-that-1-66-are-for-content-67-70-are related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/80-character
+
+```toml
+[kovan]
+id = "77312e4d724b"
+kind = "relation"
+created = "2026-12-11T07:05:11Z"
+modified = "2026-12-11T07:05:11Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p47-shows-that-1-66-are-for-content-67-70-are"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/80-character"
+kind = "related_to"
+```
