@@ -835,3 +835,18 @@ source = "artifact:2018csewg#annotation-p118-material-charge-and-mass-parameters
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-header/za-awr"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p118-qm-mass-difference-q-value related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/tab1/qm-mass-difference-q-value
+
+```toml
+[kovan]
+id = "c60321c979a2"
+kind = "relation"
+created = "2026-12-11T08:00:16Z"
+modified = "2026-12-11T08:00:16Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p118-qm-mass-difference-q-value"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/tab1/qm-mass-difference-q-value"
+kind = "related_to"
+```

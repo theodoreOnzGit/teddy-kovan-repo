@@ -126,13 +126,11 @@ FileType MF=3 File 3, describes reaction cross sections
 # Annotation (p118) — Material Charge and Mass parameters First two numbers
 
 ```toml
-connections = ["4168ddcb00cf"]
-
 [kovan]
 id = "annotation-p118-material-charge-and-mass-parameters-first-two-numbers"
 kind = "annotation"
 created = "2026-12-11T07:58:00Z"
-modified = "2026-12-11T07:58:06Z"
+modified = "2026-12-11T07:58:00Z"
 
 [source]
 page = 118
@@ -146,6 +144,50 @@ region = [
 
 Material Charge and Mass parameters
 First two numbers of the HEADER section
+
+# Annotation (p118) — QI - reaction Q value for given MT
+
+```toml
+[kovan]
+id = "annotation-p118-qi-reaction-q-value-for-given-mt"
+kind = "annotation"
+created = "2026-12-11T07:59:47Z"
+modified = "2026-12-11T07:59:47Z"
+
+[source]
+page = 118
+region = [
+    0.19434422254562378,
+    0.8404673337936401,
+    0.9246894121170044,
+    0.9263198971748352,
+]
+```
+
+QI - reaction Q value for given MT
+
+# Annotation (p118) — QM - Mass difference Q value
+
+```toml
+connections = ["c60321c979a2"]
+
+[kovan]
+id = "annotation-p118-qm-mass-difference-q-value"
+kind = "annotation"
+created = "2026-12-11T08:00:08Z"
+modified = "2026-12-11T08:00:16Z"
+
+[source]
+page = 118
+region = [
+    0.1853475123643875,
+    0.7056452631950378,
+    0.9334317445755005,
+    0.8361770510673523,
+]
+```
+
+QM - Mass difference Q value
 # Annotation (p119) — Shows the structure of MF=3 section
 
 ```toml
