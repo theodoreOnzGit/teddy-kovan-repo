@@ -865,3 +865,18 @@ source = "artifact:2018csewg#annotation-p118-qi-reaction-q-value-for-given-mt"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/tab1/qi-reaction-q-value-lowest-state"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p119-shows-the-structure-of-mf-3-section related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-send-record-end
+
+```toml
+[kovan]
+id = "4f65a62e7082"
+kind = "relation"
+created = "2026-12-11T08:12:50Z"
+modified = "2026-12-11T08:12:50Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p119-shows-the-structure-of-mf-3-section"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-send-record-end"
+kind = "related_to"
+```

@@ -192,11 +192,13 @@ QM - Mass difference Q value
 # Annotation (p119) — Shows the structure of MF=3 section
 
 ```toml
+connections = ["4f65a62e7082"]
+
 [kovan]
 id = "annotation-p119-shows-the-structure-of-mf-3-section"
 kind = "annotation"
 created = "2026-12-11T07:52:01Z"
-modified = "2026-12-11T07:52:01Z"
+modified = "2026-12-11T08:12:50Z"
 
 [source]
 page = 119

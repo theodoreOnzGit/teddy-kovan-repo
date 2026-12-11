@@ -1,0 +1,4 @@
+schema_version = 1
+id = "endf-send-record-end"
+kind = "topic"
+name = "endf-send-record-end"
