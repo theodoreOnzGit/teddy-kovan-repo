@@ -790,3 +790,18 @@ source = "artifact:2018csewg#annotation-p50-for-any-new-section-we-always-have-a
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-header"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p118-filetype-mf-3-file-3-describes-reaction-cross-sections related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetype-mf-3
+
+```toml
+[kovan]
+id = "c81ef975e284"
+kind = "relation"
+created = "2026-12-11T07:47:56Z"
+modified = "2026-12-11T07:47:56Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p118-filetype-mf-3-file-3-describes-reaction-cross-sections"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetype-mf-3"
+kind = "related_to"
+```

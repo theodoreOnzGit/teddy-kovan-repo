@@ -88,7 +88,7 @@ connections = ["3a8f7ac868f5"]
 id = "annotation-p50-for-any-new-section-we-always-have-a"
 kind = "annotation"
 created = "2026-12-11T07:18:46Z"
-modified = "2026-12-11T07:29:26Z"
+modified = "2026-12-11T07:46:46Z"
 
 [source]
 page = 50
@@ -101,3 +101,26 @@ region = [
 ```
 
 For any new section, we always have a HEAD record in ENDF
+
+# Annotation (p118) — FileType MF=3 File 3, describes reaction cross sections
+
+```toml
+connections = ["c81ef975e284"]
+
+[kovan]
+id = "annotation-p118-filetype-mf-3-file-3-describes-reaction-cross-sections"
+kind = "annotation"
+created = "2026-12-11T07:47:45Z"
+modified = "2026-12-11T07:47:56Z"
+
+[source]
+page = 118
+region = [
+    0.0819871798157692,
+    0.1699957698583603,
+    0.9492838382720947,
+    0.5981301665306091,
+]
+```
+
+FileType MF=3 File 3, describes reaction cross sections
