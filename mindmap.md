@@ -895,3 +895,33 @@ source = "artifact:2018csewg#annotation-p51-send-record-end-fo-the-line-mat"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-send-record-end"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p122-mt1-total-cross-section related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt1-total
+
+```toml
+[kovan]
+id = "10fb72d4da94"
+kind = "relation"
+created = "2026-12-11T08:16:49Z"
+modified = "2026-12-11T08:16:49Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p122-mt1-total-cross-section"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt1-total"
+kind = "related_to"
+```
+
+# relation: artifact:2018csewg#annotation-p123-elastic-xs-mt2 related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt2-elastic
+
+```toml
+[kovan]
+id = "02a46c5a86e2"
+kind = "relation"
+created = "2026-12-11T08:18:12Z"
+modified = "2026-12-11T08:18:12Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p123-elastic-xs-mt2"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt2-elastic"
+kind = "related_to"
+```

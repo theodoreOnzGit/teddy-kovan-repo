@@ -1,0 +1,4 @@
+schema_version = 1
+id = "reaction-types"
+kind = "topic"
+name = "Reaction Types"

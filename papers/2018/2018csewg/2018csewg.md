@@ -105,13 +105,11 @@ For any new section, we always have a HEAD record in ENDF
 # Annotation (p51) — Send record - end fo the line MAT
 
 ```toml
-connections = ["2ed7796448e5"]
-
 [kovan]
 id = "annotation-p51-send-record-end-fo-the-line-mat"
 kind = "annotation"
 created = "2026-12-11T08:14:20Z"
-modified = "2026-12-11T08:14:28Z"
+modified = "2026-12-11T08:14:20Z"
 
 [source]
 page = 51
@@ -126,6 +124,7 @@ region = [
 Send record - end fo the line 
 
 MAT 0 0 0 0  0 etc...
+
 # Annotation (p118) — FileType MF=3 File 3, describes reaction cross sections
 
 ```toml
@@ -197,7 +196,7 @@ QI - reaction Q value for given MT
 id = "annotation-p118-qm-mass-difference-q-value"
 kind = "annotation"
 created = "2026-12-11T08:00:08Z"
-modified = "2026-12-11T08:00:08Z"
+modified = "2026-12-11T08:15:28Z"
 
 [source]
 page = 118
@@ -210,7 +209,6 @@ region = [
 ```
 
 QM - Mass difference Q value
-
 # Annotation (p119) — Shows the structure of MF=3 section
 
 ```toml
@@ -231,3 +229,47 @@ region = [
 ```
 
 Shows the structure of MF=3 section
+
+# Annotation (p122) — MT1 total cross section
+
+```toml
+[kovan]
+id = "annotation-p122-mt1-total-cross-section"
+kind = "annotation"
+created = "2026-12-11T08:16:37Z"
+modified = "2026-12-11T08:16:37Z"
+
+[source]
+page = 122
+region = [
+    0.09184279292821884,
+    0.5394517779350281,
+    0.9619781970977783,
+    0.9325339794158936,
+]
+```
+
+MT1 total cross section
+
+# Annotation (p123) — Elastic XS MT2
+
+```toml
+connections = ["02a46c5a86e2"]
+
+[kovan]
+id = "annotation-p123-elastic-xs-mt2"
+kind = "annotation"
+created = "2026-12-11T08:17:28Z"
+modified = "2026-12-11T08:18:12Z"
+
+[source]
+page = 123
+region = [
+    0.09265033900737762,
+    0.17437006533145905,
+    0.9472872614860535,
+    0.515911877155304,
+]
+```
+
+Elastic XS MT2

@@ -1,0 +1,4 @@
+schema_version = 1
+id = "mt2-elastic"
+kind = "topic"
+name = "MT2 Elastic"
