@@ -254,13 +254,11 @@ MT1 total cross section
 # Annotation (p122) — Shows that MT=3 is total minus elastic
 
 ```toml
-connections = ["922e92ab175f"]
-
 [kovan]
 id = "annotation-p122-shows-that-mt-3-is-total-minus-elastic"
 kind = "annotation"
 created = "2026-12-11T08:21:11Z"
-modified = "2026-12-11T08:21:22Z"
+modified = "2026-12-11T08:21:11Z"
 
 [source]
 page = 122
@@ -273,6 +271,7 @@ region = [
 ```
 
 Shows that MT=3 is total minus elastic
+
 # Annotation (p123) — Elastic XS MT2
 
 ```toml
@@ -314,3 +313,26 @@ region = [
 ```
 
 Nonelastic XS
+
+# Annotation (p123) — MT4 stands for total inelastic, with MT51-90 describing
+
+```toml
+connections = ["4140d060f899"]
+
+[kovan]
+id = "annotation-p123-mt4-stands-for-total-inelastic-with-mt51-90-describing"
+kind = "annotation"
+created = "2026-12-11T08:23:40Z"
+modified = "2026-12-11T08:23:59Z"
+
+[source]
+page = 123
+region = [
+    0.06117093563079834,
+    0.6436156034469604,
+    0.9568485021591187,
+    0.9599019885063171,
+]
+```
+
+MT4 stands for total inelastic, with MT51-90 describing the various excitination levels, and MT01 with continuum inelastic scattering

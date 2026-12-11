@@ -955,3 +955,18 @@ source = "artifact:2018csewg#annotation-p122-shows-that-mt-3-is-total-minus-elas
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt3-nonelastic-anything-besides-elastic-scattering"
 kind = "supports"
 ```
+
+# relation: artifact:2018csewg#annotation-p123-mt4-stands-for-total-inelastic-with-mt51-90-describing related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt-4-and-others-inelastic-xs
+
+```toml
+[kovan]
+id = "4140d060f899"
+kind = "relation"
+created = "2026-12-11T08:23:59Z"
+modified = "2026-12-11T08:23:59Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p123-mt4-stands-for-total-inelastic-with-mt51-90-describing"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt-4-and-others-inelastic-xs"
+kind = "related_to"
+```
