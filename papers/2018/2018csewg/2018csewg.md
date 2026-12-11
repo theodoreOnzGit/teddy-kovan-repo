@@ -102,6 +102,30 @@ region = [
 
 For any new section, we always have a HEAD record in ENDF
 
+# Annotation (p51) — Send record - end fo the line MAT
+
+```toml
+connections = ["2ed7796448e5"]
+
+[kovan]
+id = "annotation-p51-send-record-end-fo-the-line-mat"
+kind = "annotation"
+created = "2026-12-11T08:14:20Z"
+modified = "2026-12-11T08:14:28Z"
+
+[source]
+page = 51
+region = [
+    0.10532426089048386,
+    0.08912437409162521,
+    0.9220278263092041,
+    0.27080097794532776,
+]
+```
+
+Send record - end fo the line 
+
+MAT 0 0 0 0  0 etc...
 # Annotation (p118) — FileType MF=3 File 3, describes reaction cross sections
 
 ```toml
@@ -148,13 +172,11 @@ First two numbers of the HEADER section
 # Annotation (p118) — QI - reaction Q value for given MT
 
 ```toml
-connections = ["bcb74e33f626"]
-
 [kovan]
 id = "annotation-p118-qi-reaction-q-value-for-given-mt"
 kind = "annotation"
 created = "2026-12-11T07:59:47Z"
-modified = "2026-12-11T08:09:18Z"
+modified = "2026-12-11T07:59:47Z"
 
 [source]
 page = 118
@@ -167,16 +189,15 @@ region = [
 ```
 
 QI - reaction Q value for given MT
+
 # Annotation (p118) — QM - Mass difference Q value
 
 ```toml
-connections = ["c60321c979a2"]
-
 [kovan]
 id = "annotation-p118-qm-mass-difference-q-value"
 kind = "annotation"
 created = "2026-12-11T08:00:08Z"
-modified = "2026-12-11T08:00:16Z"
+modified = "2026-12-11T08:00:08Z"
 
 [source]
 page = 118
@@ -189,16 +210,15 @@ region = [
 ```
 
 QM - Mass difference Q value
+
 # Annotation (p119) — Shows the structure of MF=3 section
 
 ```toml
-connections = ["4f65a62e7082"]
-
 [kovan]
 id = "annotation-p119-shows-the-structure-of-mf-3-section"
 kind = "annotation"
 created = "2026-12-11T07:52:01Z"
-modified = "2026-12-11T08:12:50Z"
+modified = "2026-12-11T07:52:01Z"
 
 [source]
 page = 119

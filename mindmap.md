@@ -880,3 +880,18 @@ source = "artifact:2018csewg#annotation-p119-shows-the-structure-of-mf-3-section
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-send-record-end"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p51-send-record-end-fo-the-line-mat related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-send-record-end
+
+```toml
+[kovan]
+id = "2ed7796448e5"
+kind = "relation"
+created = "2026-12-11T08:14:28Z"
+modified = "2026-12-11T08:14:28Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p51-send-record-end-fo-the-line-mat"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-send-record-end"
+kind = "related_to"
+```
