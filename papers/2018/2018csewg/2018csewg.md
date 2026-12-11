@@ -123,16 +123,37 @@ region = [
 
 FileType MF=3 File 3, describes reaction cross sections
 
+# Annotation (p118) — Material Charge and Mass parameters First two numbers
+
+```toml
+connections = ["4168ddcb00cf"]
+
+[kovan]
+id = "annotation-p118-material-charge-and-mass-parameters-first-two-numbers"
+kind = "annotation"
+created = "2026-12-11T07:58:00Z"
+modified = "2026-12-11T07:58:06Z"
+
+[source]
+page = 118
+region = [
+    0.10148212313652039,
+    0.6650532484054565,
+    0.6804378032684326,
+    0.702197790145874,
+]
+```
+
+Material Charge and Mass parameters
+First two numbers of the HEADER section
 # Annotation (p119) — Shows the structure of MF=3 section
 
 ```toml
-connections = ["ebf2d08d1ad3"]
-
 [kovan]
 id = "annotation-p119-shows-the-structure-of-mf-3-section"
 kind = "annotation"
 created = "2026-12-11T07:52:01Z"
-modified = "2026-12-11T07:53:13Z"
+modified = "2026-12-11T07:52:01Z"
 
 [source]
 page = 119

@@ -820,3 +820,18 @@ source = "artifact:2018csewg#annotation-p119-shows-the-structure-of-mf-3-section
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p118-material-charge-and-mass-parameters-first-two-numbers related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-header/za-awr
+
+```toml
+[kovan]
+id = "4168ddcb00cf"
+kind = "relation"
+created = "2026-12-11T07:58:06Z"
+modified = "2026-12-11T07:58:06Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p118-material-charge-and-mass-parameters-first-two-numbers"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-header/za-awr"
+kind = "related_to"
+```
