@@ -1,0 +1,4 @@
+schema_version = 1
+id = "mt18-fission"
+kind = "topic"
+name = "MT18 fission (sum of first, second third...)"

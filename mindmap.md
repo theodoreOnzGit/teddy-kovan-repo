@@ -970,3 +970,18 @@ source = "artifact:2018csewg#annotation-p123-mt4-stands-for-total-inelastic-with
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt-4-and-others-inelastic-xs"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p124-mt-18-total-fission-19-21-is-first-chance-second related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt18-fission-sum-of-first-second-third
+
+```toml
+[kovan]
+id = "45ddd40851ec"
+kind = "relation"
+created = "2026-12-11T08:53:47Z"
+modified = "2026-12-11T08:53:47Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p124-mt-18-total-fission-19-21-is-first-chance-second"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt18-fission-sum-of-first-second-third"
+kind = "related_to"
+```

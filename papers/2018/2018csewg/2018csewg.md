@@ -317,13 +317,11 @@ Nonelastic XS
 # Annotation (p123) — MT4 stands for total inelastic, with MT51-90 describing
 
 ```toml
-connections = ["4140d060f899"]
-
 [kovan]
 id = "annotation-p123-mt4-stands-for-total-inelastic-with-mt51-90-describing"
 kind = "annotation"
 created = "2026-12-11T08:23:40Z"
-modified = "2026-12-11T08:23:59Z"
+modified = "2026-12-11T08:23:40Z"
 
 [source]
 page = 123
@@ -336,3 +334,28 @@ region = [
 ```
 
 MT4 stands for total inelastic, with MT51-90 describing the various excitination levels, and MT01 with continuum inelastic scattering
+
+# Annotation (p124) — MT=18, total fission, 19-21 is first chance, second
+
+```toml
+connections = ["45ddd40851ec"]
+
+[kovan]
+id = "annotation-p124-mt-18-total-fission-19-21-is-first-chance-second"
+kind = "annotation"
+created = "2026-12-11T08:53:12Z"
+modified = "2026-12-11T08:53:47Z"
+
+[source]
+page = 124
+region = [
+    0.07541005313396454,
+    0.57436603307724,
+    0.9285672307014465,
+    0.937903881072998,
+]
+```
+
+MT=18, total fission, 19-21 is first chance, second chance and third chance fission, 
+MT 38 is fourth chance fission.
+MT=18 is the full sum of all these
