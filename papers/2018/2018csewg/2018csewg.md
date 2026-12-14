@@ -10,6 +10,68 @@ modified = "2026-12-11T06:55:14Z"
 
 ## Summary
 
+# Table 4
+
+```toml
+connections = ["2f07fa39f4d0"]
+
+[kovan]
+id = "table-4"
+kind = "digitised_table"
+created = "2026-12-14T08:51:07Z"
+modified = "2026-12-14T08:51:22Z"
+
+[source]
+page = 30
+region = [
+    0.1301795095205307,
+    0.2674739360809326,
+    0.9150882959365845,
+    0.8197184801101685,
+]
+
+[extraction]
+method = "pdf_native"
+figure = "Table 4"
+digitised_by = "teddy0 via kovan (gui, table grid, every value entered by hand)"
+digitised_at = "2026-12-14T08:51:07Z"
+```
+
+### start of data series
+
+### Series: Table 4
+
+```csv
+MF ,Description
+1,General information
+2,Resonance parameter data
+3,Reaction cross sections
+4,Angular distributions for emitted particles
+5,Energy distributions for emitted particles
+6,Energy-angle distributions for emitted particles
+7,Thermal neutron scattering law data
+8,Radioactivity and fsi sion-product yield data
+9,Multiplicities for radioactive nuclide production
+10,Cross sections for radioactive nuclide production
+12,Multiplicities for photon production
+13,Cross sections for photon production
+14,Angular distributions for photon production
+15,Energy distributions for photon production
+23,Photo- or electro-atomic interaction cross sections
+26,Electro-atomic angle and energy distribution
+27,Atomic form factors or scattering functions for photo-atomic
+28,Atomic relaxation data
+30,Data covariances obtained from parameter covariances and s
+31,Data covariances for nu(bar)
+32,Data covariances for resonance parameters
+33,Data covariances for reaction cross sections
+34,Data covariances for angular distributions
+35,Data covariances for energy distributions
+39,Data covariances for radionuclide production yields
+40,Data covariances for radionuclide production cross sections
+```
+
+### end of series
 # Annotation (p37) — MT102 Absorption or radiative capture
 
 ```toml
@@ -200,13 +262,11 @@ MAT 0 0 0 0  0 etc...
 # Annotation (p118) — FileType MF=3 File 3, describes reaction cross sections
 
 ```toml
-connections = ["90acbbdc1619"]
-
 [kovan]
 id = "annotation-p118-filetype-mf-3-file-3-describes-reaction-cross-sections"
 kind = "annotation"
 created = "2026-12-11T07:47:45Z"
-modified = "2026-12-14T08:47:47Z"
+modified = "2026-12-14T08:50:12Z"
 
 [source]
 page = 118

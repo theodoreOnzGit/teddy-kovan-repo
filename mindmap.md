@@ -791,20 +791,7 @@ target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-
 kind = "related_to"
 ```
 
-# relation: artifact:2018csewg#annotation-p118-filetype-mf-3-file-3-describes-reaction-cross-sections related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetype-mf-3
 
-```toml
-[kovan]
-id = "c81ef975e284"
-kind = "relation"
-created = "2026-12-11T07:47:56Z"
-modified = "2026-12-14T08:47:08Z"
-
-[relation]
-source = "artifact:2018csewg#annotation-p118-filetype-mf-3-file-3-describes-reaction-cross-sections"
-target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes"
-kind = "related_to"
-```
 # relation: artifact:2018csewg#annotation-p119-shows-the-structure-of-mf-3-section related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention
 
 ```toml
@@ -1042,5 +1029,20 @@ modified = "2026-12-14T08:47:47Z"
 [relation]
 source = "artifact:2018csewg#annotation-p118-filetype-mf-3-file-3-describes-reaction-cross-sections"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections"
+kind = "related_to"
+```
+
+# relation: artifact:2018csewg#table-4 related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes
+
+```toml
+[kovan]
+id = "2f07fa39f4d0"
+kind = "relation"
+created = "2026-12-14T08:51:22Z"
+modified = "2026-12-14T08:51:22Z"
+
+[relation]
+source = "artifact:2018csewg#table-4"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes"
 kind = "related_to"
 ```
