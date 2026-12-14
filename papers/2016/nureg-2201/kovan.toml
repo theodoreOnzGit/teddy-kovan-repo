@@ -1,0 +1,12 @@
+schema_version = 1
+id = "nureg-2201"
+kind = "paper"
+
+[source]
+access = "open"
+storage = "local"
+pdf = "../../../literature/standard-corpus/kovan-standard-open-corpus/nrc/ML16245A032.pdf"
+corpus = "nureg-2201"
+
+[classification]
+topics = ["02-nuclear-safety/severe-accidents/probabilistic-risk-assessment"]

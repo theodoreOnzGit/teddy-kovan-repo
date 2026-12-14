@@ -798,14 +798,13 @@ kind = "related_to"
 id = "c81ef975e284"
 kind = "relation"
 created = "2026-12-11T07:47:56Z"
-modified = "2026-12-11T07:47:56Z"
+modified = "2026-12-14T08:47:08Z"
 
 [relation]
 source = "artifact:2018csewg#annotation-p118-filetype-mf-3-file-3-describes-reaction-cross-sections"
-target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetype-mf-3"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes"
 kind = "related_to"
 ```
-
 # relation: artifact:2018csewg#annotation-p119-shows-the-structure-of-mf-3-section related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention
 
 ```toml
@@ -1028,5 +1027,20 @@ modified = "2026-12-11T09:02:37Z"
 [relation]
 source = "artifact:2018csewg#annotation-p37-mt102-absorption-or-radiative-capture"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt102-absorption-radiative-capture"
+kind = "related_to"
+```
+
+# relation: artifact:2018csewg#annotation-p118-filetype-mf-3-file-3-describes-reaction-cross-sections related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections
+
+```toml
+[kovan]
+id = "90acbbdc1619"
+kind = "relation"
+created = "2026-12-14T08:47:47Z"
+modified = "2026-12-14T08:47:47Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p118-filetype-mf-3-file-3-describes-reaction-cross-sections"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections"
 kind = "related_to"
 ```

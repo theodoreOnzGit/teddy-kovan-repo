@@ -138,7 +138,7 @@ the case in Hydrogen-1
 id = "annotation-p48-paragraph-shows-what-endf-mat-mt-and-mf"
 kind = "annotation"
 created = "2026-12-11T07:10:55Z"
-modified = "2026-12-11T07:10:55Z"
+modified = "2026-12-14T08:35:53Z"
 
 [source]
 page = 48
@@ -151,7 +151,6 @@ region = [
 ```
 
 Paragraph shows what endf MAT, MT and MF actually stands for
-
 # Annotation (p50) — For any new section, we always have a
 
 ```toml
@@ -201,11 +200,13 @@ MAT 0 0 0 0  0 etc...
 # Annotation (p118) — FileType MF=3 File 3, describes reaction cross sections
 
 ```toml
+connections = ["90acbbdc1619"]
+
 [kovan]
 id = "annotation-p118-filetype-mf-3-file-3-describes-reaction-cross-sections"
 kind = "annotation"
 created = "2026-12-11T07:47:45Z"
-modified = "2026-12-11T07:47:45Z"
+modified = "2026-12-14T08:47:47Z"
 
 [source]
 page = 118
@@ -218,7 +219,6 @@ region = [
 ```
 
 FileType MF=3 File 3, describes reaction cross sections
-
 # Annotation (p118) — Material Charge and Mass parameters First two numbers
 
 ```toml
