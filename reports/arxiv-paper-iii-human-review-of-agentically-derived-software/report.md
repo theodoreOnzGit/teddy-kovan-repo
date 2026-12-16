@@ -208,7 +208,11 @@ slot = 1
 id = "n8"
 kind = "note"
 created = "2026-12-16T05:48:45+00:00"
-modified = "2026-12-16T07:26:24+00:00"
+modified = "2026-12-16T07:45:00+00:00"
+
+[[relation]]
+target = "paper:gao2026autopilot"
+kind = "supports"
 
 [report]
 parent = "n2"

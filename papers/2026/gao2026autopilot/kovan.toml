@@ -1,0 +1,12 @@
+schema_version = 1
+id = "gao2026autopilot"
+kind = "paper"
+
+[source]
+access = "restricted"
+storage = "local"
+pdf = "../../../literature/proprietary/gao2026autopilot.pdf"
+repo = "proprietary"
+
+[classification]
+topics = ["unsorted"]
