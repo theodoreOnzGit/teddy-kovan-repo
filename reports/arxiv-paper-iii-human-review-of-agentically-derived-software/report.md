@@ -264,10 +264,48 @@ or generally, large pull requests with lots of unfamiliar code
 id = "n33"
 kind = "note"
 created = "2026-12-16T07:26:45+00:00"
-modified = "2026-12-16T07:27:00+00:00"
+modified = "2026-12-16T08:16:27+00:00"
+
+[[relation]]
+target = "artifact:adams2026automating#annotation-p1-meta-uses-risk-stratified-system-to-classify-code"
+kind = "supports"
 
 [report]
 parent = "n7"
+role = "node"
+section = "narrative"
+```
+
+# There is a middle ground where risk stratification is used to ration limited human review resource.
+
+```toml
+[kovan]
+id = "n34"
+kind = "note"
+created = "2026-12-16T08:16:44+00:00"
+modified = "2026-12-16T08:17:09+00:00"
+
+[report]
+parent = "n2"
+role = "node"
+section = "narrative"
+```
+
+# Meta uses RADAR funnelling approach stratify code diffs according to their risk profile, rationing limited human review resource according to their risk.
+
+```toml
+[kovan]
+id = "n35"
+kind = "note"
+created = "2026-12-16T08:17:09+00:00"
+modified = "2026-12-16T08:18:04+00:00"
+
+[[relation]]
+target = "artifact:adams2026automating#annotation-p1-meta-uses-risk-stratified-system-to-classify-code"
+kind = "supports"
+
+[report]
+parent = "n34"
 role = "node"
 section = "narrative"
 ```

@@ -1,0 +1,12 @@
+schema_version = 1
+id = "adams2026automating"
+kind = "paper"
+
+[source]
+access = "open"
+storage = "local"
+pdf = "../../../literature/open-corpus/theodore-open-corpus/adams2026automating.pdf"
+repo = "open"
+
+[classification]
+topics = ["unsorted"]
