@@ -32,7 +32,21 @@ Headlines, in order:
 
 ### Why this work matters
 
-- Agentic Software has to be validated before it is trustworthy
+AI can produce plausilble looking software,
+it may be right 80%-90% of the time,
+look extremely impressive,
+but when investigation occurs under the 
+hood,
+it is not complete
+
+- Therefore, agentic Software has to be validated before it is trustworthy
+  - While, AI has improved substantially in terms of frontier models,
+    - Hallucination rates have dropped
+    - Agents can potentially solve complex math problems within short timeframes previously impossible for mathematicians
+  - yet, AI is not considered 100% trustworthy as of 2026
+    - For safety critical or production ready scientific software, human review is still required
+    - humans authors must take responsibility for agentic outputs as a matter of ethics
+    - for us to do so, outputs such as agentic code must be thoroughly reviewed
 
 ### Problems and open questions
 
@@ -41,7 +55,7 @@ Headlines, in order:
 ### What others have tried
 
 - Used other agents to verify agentic software
-- give up
+- give up (not going to even try review)
 
 ### Our approach
 
@@ -52,5 +66,6 @@ Headlines, in order:
 ### How it relates to others' work
 
 - NASA had their own code review software
+  - *supports*: corpus:literature/10cfr50
 - Zotero had literature review
 

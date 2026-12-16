@@ -19,7 +19,7 @@ role = "report"
 id = "n22"
 kind = "note"
 created = "2026-12-16T06:54:18+00:00"
-modified = "2026-12-16T06:54:18+00:00"
+modified = "2026-12-16T07:16:53+00:00"
 
 [report]
 role = "node"
@@ -27,17 +27,129 @@ section = "narrative"
 slot = 0
 ```
 
-# Agentic Software has to be validated before it is trustworthy
+AI can produce plausilble looking software,
+it may be right 80%-90% of the time,
+look extremely impressive,
+but when investigation occurs under the 
+hood,
+it is not complete
+
+# Therefore, agentic Software has to be validated before it is trustworthy
 
 ```toml
 [kovan]
 id = "n6"
 kind = "note"
 created = "2026-12-16T05:48:23+00:00"
-modified = "2026-12-16T06:55:14+00:00"
+modified = "2026-12-16T07:17:06+00:00"
 
 [report]
 parent = "n22"
+role = "node"
+section = "narrative"
+```
+
+# While, AI has improved substantially in terms of frontier models,
+
+```toml
+[kovan]
+id = "n25"
+kind = "note"
+created = "2026-12-16T07:14:25+00:00"
+modified = "2026-12-16T07:17:18+00:00"
+
+[report]
+parent = "n6"
+role = "node"
+section = "narrative"
+```
+
+# Hallucination rates have dropped
+
+```toml
+[kovan]
+id = "n27"
+kind = "note"
+created = "2026-12-16T07:17:18+00:00"
+modified = "2026-12-16T07:17:27+00:00"
+
+[report]
+parent = "n25"
+role = "node"
+section = "narrative"
+```
+
+# Agents can potentially solve complex math problems within short timeframes previously impossible for mathematicians
+
+```toml
+[kovan]
+id = "n28"
+kind = "note"
+created = "2026-12-16T07:17:29+00:00"
+modified = "2026-12-16T07:18:22+00:00"
+
+[report]
+parent = "n25"
+role = "node"
+section = "narrative"
+```
+
+# yet, AI is not considered 100% trustworthy as of 2026
+
+```toml
+[kovan]
+id = "n26"
+kind = "note"
+created = "2026-12-16T07:14:43+00:00"
+modified = "2026-12-16T07:18:40+00:00"
+
+[report]
+parent = "n6"
+role = "node"
+section = "narrative"
+```
+
+# For safety critical or production ready scientific software, human review is still required
+
+```toml
+[kovan]
+id = "n29"
+kind = "note"
+created = "2026-12-16T07:18:40+00:00"
+modified = "2026-12-16T07:20:09+00:00"
+
+[report]
+parent = "n26"
+role = "node"
+section = "narrative"
+```
+
+# humans authors must take responsibility for agentic outputs as a matter of ethics
+
+```toml
+[kovan]
+id = "n30"
+kind = "note"
+created = "2026-12-16T07:20:09+00:00"
+modified = "2026-12-16T07:20:31+00:00"
+
+[report]
+parent = "n26"
+role = "node"
+section = "narrative"
+```
+
+# for us to do so, outputs such as agentic code must be thoroughly reviewed
+
+```toml
+[kovan]
+id = "n31"
+kind = "note"
+created = "2026-12-16T07:20:31+00:00"
+modified = "2026-12-16T07:20:52+00:00"
+
+[report]
+parent = "n26"
 role = "node"
 section = "narrative"
 ```
@@ -102,14 +214,14 @@ role = "node"
 section = "narrative"
 ```
 
-# give up
+# give up (not going to even try review)
 
 ```toml
 [kovan]
 id = "n8"
 kind = "note"
 created = "2026-12-16T05:48:45+00:00"
-modified = "2026-12-16T05:49:17+00:00"
+modified = "2026-12-16T07:14:18+00:00"
 
 [report]
 parent = "n2"
@@ -200,7 +312,11 @@ slot = 4
 id = "n12"
 kind = "note"
 created = "2026-12-16T05:51:24+00:00"
-modified = "2026-12-16T05:51:24+00:00"
+modified = "2026-12-16T06:58:06+00:00"
+
+[[relation]]
+target = "corpus:literature/10cfr50"
+kind = "supports"
 
 [report]
 parent = "n5"
