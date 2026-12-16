@@ -8,36 +8,34 @@ created = "2026-09-22T15:12:51Z"
 modified = "2026-09-22T15:12:51Z"
 ```
 
-# relation: artifact:2022laur1720093#annotation-p58-for-njoy-the-resonance-representations-are-single-level related_to collection:nuclear-engineering/nuclear-data/resonance-representations
+# relation: artifact:2022laur1720093#annotation-p58-for-njoy-the-resonance-representations-are-single-level implements collection:nuclear-engineering/nuclear-data/resonance-representations
 
 ```toml
 [kovan]
 id = "65e043fde7e5"
 kind = "relation"
 created = "2026-09-23T02:13:10Z"
-modified = "2026-09-23T02:13:10Z"
+modified = "2026-12-16T02:06:47Z"
 
 [relation]
 source = "artifact:2022laur1720093#annotation-p58-for-njoy-the-resonance-representations-are-single-level"
 target = "collection:nuclear-engineering/nuclear-data/resonance-representations"
-kind = "related_to"
+kind = "implements"
 ```
-
-# relation: artifact:2022laur1720093#annotation-p58-for-njoy-the-resonance-representations-are-single-level related_to collection:nuclear-engineering/nuclear-data/resonance-representations/oudated
+# relation: artifact:2022laur1720093#annotation-p58-for-njoy-the-resonance-representations-are-single-level implements collection:nuclear-engineering/nuclear-data/resonance-representations/oudated
 
 ```toml
 [kovan]
 id = "e54938a368f1"
 kind = "relation"
 created = "2026-09-23T02:20:13Z"
-modified = "2026-09-23T02:20:13Z"
+modified = "2026-12-16T02:06:58Z"
 
 [relation]
 source = "artifact:2022laur1720093#annotation-p58-for-njoy-the-resonance-representations-are-single-level"
 target = "collection:nuclear-engineering/nuclear-data/resonance-representations/oudated"
-kind = "related_to"
+kind = "implements"
 ```
-
 # relation: artifact:2022laur1720093#annotation-p59-linear-linear-interpolation-used-for-energy implements collection:nuclear-engineering/scientific-computing/codes/njoy/modules/reconr/linear-interpolation
 
 ```toml
@@ -731,21 +729,20 @@ target = "collection:nuclear-engineering/scientific-computing/codes/njoy/2016/re
 kind = "related_to"
 ```
 
-# relation: artifact:2018csewg#annotation-p46-endf-uses-80-chacter-punchcard-format-due-to related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/80-character
+# relation: artifact:2018csewg#annotation-p46-endf-uses-80-chacter-punchcard-format-due-to implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/80-character
 
 ```toml
 [kovan]
 id = "95d66106e388"
 kind = "relation"
 created = "2026-12-11T06:57:43Z"
-modified = "2026-12-11T06:57:43Z"
+modified = "2026-12-15T01:49:39Z"
 
 [relation]
 source = "artifact:2018csewg#annotation-p46-endf-uses-80-chacter-punchcard-format-due-to"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/80-character"
-kind = "related_to"
+kind = "implements"
 ```
-
 # relation: artifact:2018csewg#annotation-p47-shows-that-1-66-are-for-content-67-70-are related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/80-character
 
 ```toml
@@ -761,21 +758,20 @@ target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-
 kind = "related_to"
 ```
 
-# relation: artifact:2018csewg#annotation-p48-paragraph-shows-what-endf-mat-mt-and-mf related_to artifact:2018csewg#annotation-p46-endf-uses-80-chacter-punchcard-format-due-to
+# relation: artifact:2018csewg#annotation-p48-paragraph-shows-what-endf-mat-mt-and-mf contradicts artifact:2018csewg#annotation-p46-endf-uses-80-chacter-punchcard-format-due-to
 
 ```toml
 [kovan]
 id = "0fd059cab681"
 kind = "relation"
 created = "2026-12-11T07:11:05Z"
-modified = "2026-12-11T07:11:05Z"
+modified = "2026-12-15T01:51:27Z"
 
 [relation]
 source = "artifact:2018csewg#annotation-p48-paragraph-shows-what-endf-mat-mt-and-mf"
 target = "artifact:2018csewg#annotation-p46-endf-uses-80-chacter-punchcard-format-due-to"
-kind = "related_to"
+kind = "contradicts"
 ```
-
 # relation: artifact:2018csewg#annotation-p50-for-any-new-section-we-always-have-a related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-header
 
 ```toml
