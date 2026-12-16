@@ -178,11 +178,26 @@ Review is important! But there are roadblocks
 id = "n9"
 kind = "note"
 created = "2026-12-16T05:49:03+00:00"
-modified = "2026-12-16T13:05:42+00:00"
+modified = "2026-12-16T13:10:52+00:00"
 
 [[relation]]
 target = "artifact:adams2026automating#annotation-p1-agentic-coding-now-responsible-for-80-of-loc"
 kind = "supports"
+
+[report]
+parent = "n24"
+role = "node"
+section = "narrative"
+```
+
+# Code review is tedious, why bother when we can purchase existing software
+
+```toml
+[kovan]
+id = "n11"
+kind = "note"
+created = "2026-12-16T05:50:47+00:00"
+modified = "2026-12-16T13:10:51+00:00"
 
 [report]
 parent = "n24"
@@ -344,37 +359,6 @@ role = "node"
 section = "narrative"
 ```
 
-# Problems and open questions
-
-```toml
-[kovan]
-id = "n3"
-kind = "note"
-created = "2026-12-16T05:46:39+00:00"
-modified = "2026-12-16T05:59:43+00:00"
-
-[report]
-parent = "n4"
-role = "node"
-section = "narrative"
-slot = 2
-```
-
-# Code review is tedious, why bother when we can purchase existing software
-
-```toml
-[kovan]
-id = "n11"
-kind = "note"
-created = "2026-12-16T05:50:47+00:00"
-modified = "2026-12-16T05:50:47+00:00"
-
-[report]
-parent = "n3"
-role = "node"
-section = "narrative"
-```
-
 # How it relates to others' work
 
 ```toml
@@ -397,11 +381,7 @@ slot = 4
 id = "n12"
 kind = "note"
 created = "2026-12-16T05:51:24+00:00"
-modified = "2026-12-16T06:58:06+00:00"
-
-[[relation]]
-target = "corpus:literature/10cfr50"
-kind = "supports"
+modified = "2026-12-16T13:06:31+00:00"
 
 [report]
 parent = "n5"
@@ -420,6 +400,20 @@ modified = "2026-12-16T05:51:39+00:00"
 
 [report]
 parent = "n5"
+role = "node"
+section = "narrative"
+```
+
+# (untitled)
+
+```toml
+[kovan]
+id = "n36"
+kind = "note"
+created = "2026-12-16T13:11:46+00:00"
+modified = "2026-12-16T13:11:57+00:00"
+
+[report]
 role = "node"
 section = "narrative"
 ```
