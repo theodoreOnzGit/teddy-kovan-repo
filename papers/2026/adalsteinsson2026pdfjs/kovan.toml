@@ -1,0 +1,12 @@
+schema_version = 1
+id = "adalsteinsson2026pdfjs"
+kind = "paper"
+
+[source]
+access = "restricted"
+storage = "local"
+pdf = "../../../literature/proprietary/adalsteinsson2026pdfjs.pdf"
+repo = "proprietary"
+
+[classification]
+topics = ["unsorted"]

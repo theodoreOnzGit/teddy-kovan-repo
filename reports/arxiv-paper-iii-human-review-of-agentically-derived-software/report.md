@@ -161,13 +161,15 @@ section = "narrative"
 id = "n24"
 kind = "note"
 created = "2026-12-16T06:54:26+00:00"
-modified = "2026-12-16T06:54:26+00:00"
+modified = "2026-12-16T07:21:54+00:00"
 
 [report]
 role = "node"
 section = "narrative"
 slot = 2
 ```
+
+Review is important! But there are roadblocks
 
 # Too many lines of code, software generation outpaces validation speed
 
@@ -199,21 +201,6 @@ section = "narrative"
 slot = 1
 ```
 
-# Used other agents to verify agentic software
-
-```toml
-[kovan]
-id = "n7"
-kind = "note"
-created = "2026-12-16T05:48:42+00:00"
-modified = "2026-12-16T05:49:17+00:00"
-
-[report]
-parent = "n2"
-role = "node"
-section = "narrative"
-```
-
 # give up (not going to even try review)
 
 ```toml
@@ -221,10 +208,62 @@ section = "narrative"
 id = "n8"
 kind = "note"
 created = "2026-12-16T05:48:45+00:00"
-modified = "2026-12-16T07:14:18+00:00"
+modified = "2026-12-16T07:26:24+00:00"
 
 [report]
 parent = "n2"
+role = "node"
+section = "narrative"
+```
+
+# This is just AI slop, not acceptable
+
+```toml
+[kovan]
+id = "n32"
+kind = "note"
+created = "2026-12-16T07:26:31+00:00"
+modified = "2026-12-16T07:26:39+00:00"
+
+[report]
+parent = "n8"
+role = "node"
+section = "narrative"
+```
+
+# Used other agents to verify agentic software
+
+```toml
+[kovan]
+id = "n7"
+kind = "note"
+created = "2026-12-16T05:48:42+00:00"
+modified = "2026-12-16T07:38:40+00:00"
+
+[[relation]]
+target = "artifact:adalsteinsson2026pdfjs#annotation-p1-and-concerns-around-false-positives-in-practice-developers"
+kind = "supports"
+
+[report]
+parent = "n2"
+role = "node"
+section = "narrative"
+```
+
+Software industry has used AI agents to review agentically generated code, 
+or generally, large pull requests with lots of unfamiliar code
+
+# Perhaps useful for some applications, but trust issues remain where AI checks AI.
+
+```toml
+[kovan]
+id = "n33"
+kind = "note"
+created = "2026-12-16T07:26:45+00:00"
+modified = "2026-12-16T07:27:00+00:00"
+
+[report]
+parent = "n7"
 role = "node"
 section = "narrative"
 ```
