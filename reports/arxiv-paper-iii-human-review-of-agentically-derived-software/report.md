@@ -492,3 +492,22 @@ role = "node"
 section = "introduction"
 slot = 4
 ```
+
+# results_table
+
+```toml
+[kovan]
+id = "d1"
+kind = "note"
+created = "2026-12-16T13:47:26+00:00"
+modified = "2026-12-16T13:50:05+00:00"
+
+[report]
+file = "data/results-table.csv"
+role = "dataset"
+
+[report.preview]
+mode = "table"
+scale = "linear"
+x_column = 2
+```
