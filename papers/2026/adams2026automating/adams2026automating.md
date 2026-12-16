@@ -35,14 +35,14 @@ This has been used to reduce the review bottlenecks.
 
 Lower risks = less human review
 
-# Annotation (p1) — Agentic coding now responsible for 80% of LOC
+# Annotation (p1) — Agentic coding now responsible for 80% new LOC, Human Review Bottleneck
 
 ```toml
 [kovan]
 id = "annotation-p1-agentic-coding-now-responsible-for-80-of-loc"
 kind = "annotation"
 created = "2026-12-16T08:15:34Z"
-modified = "2026-12-16T08:15:59Z"
+modified = "2026-12-16T13:04:56Z"
 
 [source]
 page = 1

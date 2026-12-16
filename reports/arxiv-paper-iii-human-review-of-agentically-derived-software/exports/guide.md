@@ -1,4 +1,4 @@
-# Research Narrative Guide: arxiv paper iii - human review of agentically derived software
+# Research Narrative Guide: outram park paper iii - human review of agentically derived software
 
 *Scientific Journal*
 
@@ -50,12 +50,24 @@ it is not complete
 
 ### Problems and open questions
 
+Review is important! But there are roadblocks
+
 - Too many lines of code, software generation outpaces validation speed
 
 ### What others have tried
 
-- Used other agents to verify agentic software
 - give up (not going to even try review)
+  - *supports*: paper:gao2026autopilot
+  - This is just AI slop, not acceptable
+- Used other agents to verify agentic software
+  Software industry has used AI agents to review agentically generated code, 
+  or generally, large pull requests with lots of unfamiliar code
+  - *supports*: artifact:adalsteinsson2026pdfjs#annotation-p1-and-concerns-around-false-positives-in-practice-developers
+  - Perhaps useful for some applications, but trust issues remain where AI checks AI.
+    - *supports*: artifact:adams2026automating#annotation-p1-meta-uses-risk-stratified-system-to-classify-code
+- There is a middle ground where risk stratification is used to ration limited human review resource.
+  - Meta uses RADAR funnelling approach stratify code diffs according to their risk profile, rationing limited human review resource according to their risk.
+    - *supports*: artifact:adams2026automating#annotation-p1-meta-uses-risk-stratified-system-to-classify-code
 
 ### Our approach
 

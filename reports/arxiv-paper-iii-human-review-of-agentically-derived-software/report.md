@@ -1,11 +1,11 @@
-# arxiv paper iii - human review of agentically derived software
+# outram park paper iii - human review of agentically derived software
 
 ```toml
 [kovan]
 id = "report"
 kind = "note"
 created = "2026-12-16T05:46:39+00:00"
-modified = "2026-12-16T05:46:39+00:00"
+modified = "2026-12-16T13:02:21+00:00"
 
 [report]
 preset = "scientific_journal"
@@ -178,7 +178,11 @@ Review is important! But there are roadblocks
 id = "n9"
 kind = "note"
 created = "2026-12-16T05:49:03+00:00"
-modified = "2026-12-16T06:55:03+00:00"
+modified = "2026-12-16T13:05:42+00:00"
+
+[[relation]]
+target = "artifact:adams2026automating#annotation-p1-agentic-coding-now-responsible-for-80-of-loc"
+kind = "supports"
 
 [report]
 parent = "n24"
