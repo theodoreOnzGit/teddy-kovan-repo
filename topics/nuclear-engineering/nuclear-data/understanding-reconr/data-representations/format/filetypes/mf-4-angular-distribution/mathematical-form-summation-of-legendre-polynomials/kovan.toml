@@ -1,0 +1,4 @@
+schema_version = 1
+id = "mathematical-form-summation"
+kind = "topic"
+name = "Mathematical form (summation of Legendre Polynomials)"

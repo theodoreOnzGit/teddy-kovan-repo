@@ -532,3 +532,97 @@ region = [
 
 charged particle (MT600-849) 
 (n,p), (n,d), (n,alpha), (n,T), (n, 3He) etc.
+
+# Annotation (p127) — MF=4 Angular Distribution
+
+```toml
+connections = ["af263b627b8e"]
+
+[kovan]
+id = "annotation-p127-mf-4-angular-distribution"
+kind = "annotation"
+created = "2026-12-16T13:54:34Z"
+modified = "2026-12-16T13:56:20Z"
+
+[source]
+page = 127
+region = [
+    0.046781934797763824,
+    0.18984432518482208,
+    0.9369938969612122,
+    0.3924886882305145,
+]
+```
+
+MF=4 Angular Distribution
+
+# Annotation (p127) — Normalisation of MF=4
+
+```toml
+connections = ["8509a608dd37"]
+
+[kovan]
+id = "annotation-p127-normalisation-of-mf-4"
+kind = "annotation"
+created = "2026-12-16T13:57:02Z"
+modified = "2026-12-16T13:57:08Z"
+
+[source]
+page = 127
+region = [
+    0.13409475982189178,
+    0.8364517688751221,
+    0.9490332007408142,
+    0.9402119517326355,
+]
+```
+
+Normalisation of MF=4
+
+# Annotation (p128) — Mathematical form (summation) Based on mu and energy
+
+```toml
+connections = ["591000494852"]
+
+[kovan]
+id = "annotation-p128-mathematical-form-summation-based-on-mu-and-energy"
+kind = "annotation"
+created = "2026-12-16T13:58:06Z"
+modified = "2026-12-16T13:58:12Z"
+
+[source]
+page = 128
+region = [
+    0.12050485610961914,
+    0.10718006640672684,
+    0.9489572644233704,
+    0.2495151162147522,
+]
+```
+
+Mathematical form (summation)
+
+Based on mu and energy
+
+# Annotation (p129) — Angular Distribution Data formats
+
+```toml
+connections = ["27d4d0b01fea"]
+
+[kovan]
+id = "annotation-p129-angular-distribution-data-formats"
+kind = "annotation"
+created = "2026-12-16T13:59:57Z"
+modified = "2026-12-16T14:00:20Z"
+
+[source]
+page = 129
+region = [
+    0.14490236341953278,
+    0.26870593428611755,
+    0.9261853694915771,
+    0.4122143089771271,
+]
+```
+
+Angular Distribution Data formats

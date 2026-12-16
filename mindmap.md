@@ -1042,3 +1042,63 @@ source = "artifact:2018csewg#table-4"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes"
 kind = "related_to"
 ```
+
+# relation: artifact:2018csewg#annotation-p127-mf-4-angular-distribution supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution
+
+```toml
+[kovan]
+id = "af263b627b8e"
+kind = "relation"
+created = "2026-12-16T13:55:40Z"
+modified = "2026-12-16T13:55:40Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p127-mf-4-angular-distribution"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution"
+kind = "supports"
+```
+
+# relation: artifact:2018csewg#annotation-p127-normalisation-of-mf-4 supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/normalisation-cos-theta-mu-integral-1
+
+```toml
+[kovan]
+id = "8509a608dd37"
+kind = "relation"
+created = "2026-12-16T13:57:08Z"
+modified = "2026-12-16T13:57:08Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p127-normalisation-of-mf-4"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/normalisation-cos-theta-mu-integral-1"
+kind = "supports"
+```
+
+# relation: artifact:2018csewg#annotation-p128-mathematical-form-summation-based-on-mu-and-energy supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/mathematical-form-summation
+
+```toml
+[kovan]
+id = "591000494852"
+kind = "relation"
+created = "2026-12-16T13:58:12Z"
+modified = "2026-12-16T13:58:44Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p128-mathematical-form-summation-based-on-mu-and-energy"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/mathematical-form-summation-of-legendre-polynomials"
+kind = "supports"
+```
+
+# relation: artifact:2018csewg#annotation-p129-angular-distribution-data-formats implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/mathematical-form-summation-of-legendre-polynomials/data-format
+
+```toml
+[kovan]
+id = "27d4d0b01fea"
+kind = "relation"
+created = "2026-12-16T14:00:20Z"
+modified = "2026-12-16T14:00:20Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p129-angular-distribution-data-formats"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/mathematical-form-summation-of-legendre-polynomials/data-format"
+kind = "implements"
+```

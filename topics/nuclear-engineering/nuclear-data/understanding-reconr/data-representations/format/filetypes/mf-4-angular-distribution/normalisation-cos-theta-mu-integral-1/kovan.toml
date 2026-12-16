@@ -1,0 +1,4 @@
+schema_version = 1
+id = "normalisation-cos-theta-mu-integral-1"
+kind = "topic"
+name = "normalisation -> cos theta (mu) integral = 1"
