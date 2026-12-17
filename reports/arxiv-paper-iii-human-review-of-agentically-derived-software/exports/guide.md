@@ -29,6 +29,7 @@ Headlines, in order:
 3. What others have tried
 4. Our approach
 5. How it relates to others' work
+6. (untitled)
 
 ### Why this work matters
 
@@ -53,6 +54,8 @@ it is not complete
 Review is important! But there are roadblocks
 
 - Too many lines of code, software generation outpaces validation speed
+  - *supports*: artifact:adams2026automating#annotation-p1-agentic-coding-now-responsible-for-80-of-loc
+- Code review is tedious, why bother when we can purchase existing software
 
 ### What others have tried
 
@@ -72,12 +75,17 @@ Review is important! But there are roadblocks
 ### Our approach
 
 - integrating literature review + code review into one single software (KOVAN)
-- Problems and open questions
-  - Code review is tedious, why bother when we can purchase existing software
 
 ### How it relates to others' work
 
 - NASA had their own code review software
-  - *supports*: corpus:literature/10cfr50
 - Zotero had literature review
 
+### (untitled)
+
+
+
+## Results (datasets)
+
+- results_table (`data/results-table.csv`)
+- htgr_pic (`data/htgr-pic.png`)

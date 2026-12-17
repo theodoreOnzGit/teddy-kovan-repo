@@ -1,0 +1,12 @@
+schema_version = 1
+id = "lane2011rmatrix"
+kind = "paper"
+
+[source]
+access = "restricted"
+storage = "local"
+pdf = "../../../literature/proprietary/lane2011rmatrix.pdf"
+repo = "proprietary"
+
+[classification]
+topics = ["unsorted"]

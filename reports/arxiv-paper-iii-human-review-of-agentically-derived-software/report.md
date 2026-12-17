@@ -511,3 +511,17 @@ mode = "table"
 scale = "linear"
 x_column = 2
 ```
+
+# htgr_pic
+
+```toml
+[kovan]
+id = "d2"
+kind = "note"
+created = "2026-12-17T03:29:29+00:00"
+modified = "2026-12-17T03:29:29+00:00"
+
+[report]
+file = "data/htgr-pic.png"
+role = "dataset"
+```
