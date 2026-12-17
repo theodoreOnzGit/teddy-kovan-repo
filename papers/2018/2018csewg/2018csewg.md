@@ -151,7 +151,7 @@ MT,SumMT,Meaning
 id = "annotation-p46-endf-uses-80-chacter-punchcard-format-due-to"
 kind = "annotation"
 created = "2026-12-11T06:57:36Z"
-modified = "2026-12-15T01:49:33Z"
+modified = "2026-12-17T02:38:25Z"
 
 [source]
 page = 46
@@ -258,6 +258,139 @@ Send record - end fo the line
 
 MAT 0 0 0 0  0 etc...
 
+# Annotation (p75) — Filetype 2 has both resolved and unresolved resonances
+
+```toml
+connections = ["bf1d72b40117"]
+
+[kovan]
+id = "annotation-p75-filetype-2-has-both-resolved-and-unresolved-resonances"
+kind = "annotation"
+created = "2026-12-17T02:48:27Z"
+modified = "2026-12-17T02:48:36Z"
+
+[source]
+page = 75
+region = [
+    0.09753058850765228,
+    0.3984844386577606,
+    0.9202189445495605,
+    0.4821259081363678,
+]
+```
+
+Filetype 2 has both resolved and unresolved resonances
+# Annotation (p77) — SLBW
+
+```toml
+connections = ["58303bf2e43b"]
+
+[kovan]
+id = "annotation-p77-slbw"
+kind = "annotation"
+created = "2026-12-17T02:57:16Z"
+modified = "2026-12-17T02:59:21Z"
+
+[source]
+page = 77
+region = [
+    0.127309188246727,
+    0.531636118888855,
+    0.9191300868988037,
+    0.6226028800010681,
+]
+```
+
+SLBW
+# Annotation (p77) — LRF2 MLBW
+
+```toml
+connections = ["2c8503417d92"]
+
+[kovan]
+id = "annotation-p77-lrf2-mlbw"
+kind = "annotation"
+created = "2026-12-17T02:59:35Z"
+modified = "2026-12-17T02:59:46Z"
+
+[source]
+page = 77
+region = [
+    0.12765881419181824,
+    0.6278499364852905,
+    0.9368064403533936,
+    0.7236607670783997,
+]
+```
+
+LRF2 MLBW
+# Annotation (p77) — LRF3 Reich-Moore, Multilevelled multi-channel R matrix
+
+```toml
+connections = ["35070fb87eed"]
+
+[kovan]
+id = "annotation-p77-lrf3-reich-moore-multilevelled-multi-channel-r-matrix"
+kind = "annotation"
+created = "2026-12-17T03:00:25Z"
+modified = "2026-12-17T03:00:37Z"
+
+[source]
+page = 77
+region = [
+    0.11757320910692215,
+    0.7294133305549622,
+    0.9485294222831726,
+    0.9251131415367126,
+]
+```
+
+LRF3 Reich-Moore,
+Multilevelled multi-channel R matrix
+# Annotation (p78) — LRF 4 Adler Adler
+
+```toml
+connections = ["021f1dbe6c0b"]
+
+[kovan]
+id = "annotation-p78-lrf-4-adler-adler"
+kind = "annotation"
+created = "2026-12-17T03:00:54Z"
+modified = "2026-12-17T03:01:01Z"
+
+[source]
+page = 78
+region = [
+    0.1547745019197464,
+    0.21769142150878906,
+    0.8922907114028931,
+    0.2798125743865967,
+]
+```
+
+LRF 4 Adler Adler
+# Annotation (p78) — LRF 7 R-Matrix Limited
+
+```toml
+connections = ["44a5fb87b4ea"]
+
+[kovan]
+id = "annotation-p78-lrf-7-r-matrix-limited"
+kind = "annotation"
+created = "2026-12-17T03:01:19Z"
+modified = "2026-12-17T03:01:27Z"
+
+[source]
+page = 78
+region = [
+    0.15884867310523987,
+    0.35136231780052185,
+    0.9007075428962708,
+    0.39083918929100037,
+]
+```
+
+LRF 7 R-Matrix Limited
 # Annotation (p118) — FileType MF=3 File 3, describes reaction cross sections
 
 ```toml

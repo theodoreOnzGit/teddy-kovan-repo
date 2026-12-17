@@ -878,36 +878,34 @@ target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-
 kind = "related_to"
 ```
 
-# relation: artifact:2018csewg#annotation-p122-mt1-total-cross-section related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt1-total
+# relation: artifact:2018csewg#annotation-p122-mt1-total-cross-section supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt1-total
 
 ```toml
 [kovan]
 id = "10fb72d4da94"
 kind = "relation"
 created = "2026-12-11T08:16:49Z"
-modified = "2026-12-11T08:16:49Z"
+modified = "2026-12-17T02:39:11Z"
 
 [relation]
 source = "artifact:2018csewg#annotation-p122-mt1-total-cross-section"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt1-total"
-kind = "related_to"
+kind = "supports"
 ```
-
-# relation: artifact:2018csewg#annotation-p123-elastic-xs-mt2 related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt2-elastic
+# relation: artifact:2018csewg#annotation-p123-elastic-xs-mt2 supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt2-elastic
 
 ```toml
 [kovan]
 id = "02a46c5a86e2"
 kind = "relation"
 created = "2026-12-11T08:18:12Z"
-modified = "2026-12-11T08:18:12Z"
+modified = "2026-12-17T02:39:00Z"
 
 [relation]
 source = "artifact:2018csewg#annotation-p123-elastic-xs-mt2"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt2-elastic"
-kind = "related_to"
+kind = "supports"
 ```
-
 # relation: artifact:2018csewg#annotation-p123-nonelastic-xs related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt3-nonelastic-anything-besides-elastic-scattering
 
 ```toml
@@ -1354,4 +1352,94 @@ modified = "2026-12-17T02:28:37Z"
 source = "artifact:2018csewg#beryllium-alpha-12c-n-example"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections/q-values/qm-qi-excited-state-energy"
 kind = "supports"
+```
+
+# relation: artifact:2018csewg#annotation-p75-filetype-2-has-both-resolved-and-unresolved-resonances supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-2-resonance-params
+
+```toml
+[kovan]
+id = "bf1d72b40117"
+kind = "relation"
+created = "2026-12-17T02:48:36Z"
+modified = "2026-12-17T02:48:36Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p75-filetype-2-has-both-resolved-and-unresolved-resonances"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-2-resonance-params"
+kind = "supports"
+```
+
+# relation: artifact:2018csewg#annotation-p77-slbw implements collection:nuclear-engineering/nuclear-data/resonance-representations/slbw
+
+```toml
+[kovan]
+id = "58303bf2e43b"
+kind = "relation"
+created = "2026-12-17T02:59:21Z"
+modified = "2026-12-17T02:59:21Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p77-slbw"
+target = "collection:nuclear-engineering/nuclear-data/resonance-representations/slbw"
+kind = "implements"
+```
+
+# relation: artifact:2018csewg#annotation-p77-lrf2-mlbw implements collection:nuclear-engineering/nuclear-data/resonance-representations/mlbw
+
+```toml
+[kovan]
+id = "2c8503417d92"
+kind = "relation"
+created = "2026-12-17T02:59:46Z"
+modified = "2026-12-17T02:59:46Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p77-lrf2-mlbw"
+target = "collection:nuclear-engineering/nuclear-data/resonance-representations/mlbw"
+kind = "implements"
+```
+
+# relation: artifact:2018csewg#annotation-p77-lrf3-reich-moore-multilevelled-multi-channel-r-matrix implements collection:nuclear-engineering/nuclear-data/resonance-representations/reich-moore
+
+```toml
+[kovan]
+id = "35070fb87eed"
+kind = "relation"
+created = "2026-12-17T03:00:37Z"
+modified = "2026-12-17T03:00:37Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p77-lrf3-reich-moore-multilevelled-multi-channel-r-matrix"
+target = "collection:nuclear-engineering/nuclear-data/resonance-representations/reich-moore"
+kind = "implements"
+```
+
+# relation: artifact:2018csewg#annotation-p78-lrf-4-adler-adler implements collection:nuclear-engineering/nuclear-data/resonance-representations/oudated/adler-adler
+
+```toml
+[kovan]
+id = "021f1dbe6c0b"
+kind = "relation"
+created = "2026-12-17T03:01:01Z"
+modified = "2026-12-17T03:01:01Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p78-lrf-4-adler-adler"
+target = "collection:nuclear-engineering/nuclear-data/resonance-representations/oudated/adler-adler"
+kind = "implements"
+```
+
+# relation: artifact:2018csewg#annotation-p78-lrf-7-r-matrix-limited implements collection:nuclear-engineering/nuclear-data/resonance-representations/reich-moore-limited
+
+```toml
+[kovan]
+id = "44a5fb87b4ea"
+kind = "relation"
+created = "2026-12-17T03:01:27Z"
+modified = "2026-12-17T03:01:27Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p78-lrf-7-r-matrix-limited"
+target = "collection:nuclear-engineering/nuclear-data/resonance-representations/reich-moore-limited"
+kind = "implements"
 ```
