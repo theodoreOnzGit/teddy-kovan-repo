@@ -1102,3 +1102,18 @@ source = "artifact:2018csewg#annotation-p129-angular-distribution-data-formats"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/mathematical-form-summation-of-legendre-polynomials/data-format"
 kind = "implements"
 ```
+
+# relation: artifact:2018csewg#annotation-p47-shows-that-1-66-are-for-content-67-70-are implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format
+
+```toml
+[kovan]
+id = "5b16abb2f281"
+kind = "relation"
+created = "2026-12-17T01:42:52Z"
+modified = "2026-12-17T01:42:52Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p47-shows-that-1-66-are-for-content-67-70-are"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format"
+kind = "implements"
+```
