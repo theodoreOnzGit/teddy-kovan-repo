@@ -1496,3 +1496,33 @@ source = "artifact:wostowski2024study#figure-4-1-right-with-natural-circulation-
 target = "collection:nuclear-engineering/pra/severe-accident/melcor"
 kind = "derived_from"
 ```
+
+# relation: artifact:wostowski2024study#fig-4-3-left-without-natural-circ-modelling derived_from collection:nuclear-engineering/pra/severe-accident/melcor
+
+```toml
+[kovan]
+id = "c40dcdb00956"
+kind = "relation"
+created = "2026-12-17T07:28:52Z"
+modified = "2026-12-17T07:28:52Z"
+
+[relation]
+source = "artifact:wostowski2024study#fig-4-3-left-without-natural-circ-modelling"
+target = "collection:nuclear-engineering/pra/severe-accident/melcor"
+kind = "derived_from"
+```
+
+# relation: artifact:wostowski2024study#fig-4-8 derived_from collection:nuclear-engineering/pra/severe-accident/melcor
+
+```toml
+[kovan]
+id = "25cf7be58785"
+kind = "relation"
+created = "2026-12-17T07:45:08Z"
+modified = "2026-12-17T07:45:08Z"
+
+[relation]
+source = "artifact:wostowski2024study#fig-4-8"
+target = "collection:nuclear-engineering/pra/severe-accident/melcor"
+kind = "derived_from"
+```
