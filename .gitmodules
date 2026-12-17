@@ -11,3 +11,6 @@
 [submodule "literature/open-literature-agentic"]
 	path = literature/open-literature-agentic
 	url = https://github.com/theodoreOnzGit/open-literature-agentic.git
+[submodule "literature/closed-literature-agentic"]
+	path = literature/closed-literature-agentic
+	url = https://github.com/theodoreOnzGit/closed-literature-agentic.git

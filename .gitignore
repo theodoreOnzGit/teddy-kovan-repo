@@ -12,3 +12,6 @@
 
 # Further corpus repositories ([repos] in kovan_root.toml)
 /literature/open-literature-agentic/
+
+# Further corpus repositories ([repos] in kovan_root.toml)
+/literature/closed-literature-agentic/
