@@ -473,6 +473,53 @@ Reaction,QM,QI,EX,MT
 ```
 
 ### end of series
+# Annotation (p120) — Gammas not represented usually MT91 is quite implicit
+
+```toml
+[kovan]
+id = "annotation-p120-gammas-not-represented-usually-mt91-is-quite-implicit"
+kind = "annotation"
+created = "2026-12-17T02:30:34Z"
+modified = "2026-12-17T02:30:34Z"
+
+[source]
+page = 120
+region = [
+    0.1129138320684433,
+    0.838382363319397,
+    0.8848671913146973,
+    0.9381072521209717,
+]
+```
+
+Gammas not represented usually
+
+MT91 is quite implicit in nature
+
+# Annotation (p121) — Resonance params have to be combined for elastic
+
+```toml
+[kovan]
+id = "annotation-p121-resonance-params-have-to-be-combined-for-elastic"
+kind = "annotation"
+created = "2026-12-17T02:35:29Z"
+modified = "2026-12-17T02:35:29Z"
+
+[source]
+page = 121
+region = [
+    0.10344861447811127,
+    0.13874197006225586,
+    0.9050843715667725,
+    0.28714990615844727,
+]
+```
+
+Resonance params have to be combined for elastic scattering (MT2)
+Fission (MT18)
+Radiative Capture (MT102)
+File 2 must then use info from file 3
+
 # Annotation (p122) — MT1 total cross section
 
 ```toml
