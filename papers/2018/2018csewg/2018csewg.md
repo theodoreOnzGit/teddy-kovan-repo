@@ -497,7 +497,7 @@ MT=18 is the full sum of all these
 id = "annotation-p125-charged-particle-mt600-849-n-p-n-d-n-alpha-n-t-n"
 kind = "annotation"
 created = "2026-12-11T08:55:47Z"
-modified = "2026-12-11T08:55:47Z"
+modified = "2026-12-17T01:45:17Z"
 
 [source]
 page = 125
@@ -511,7 +511,6 @@ region = [
 
 charged particle (MT600-849) 
 (n,p), (n,d), (n,alpha), (n,T), (n, 3He) etc.
-
 # Annotation (p127) — MF=4 Angular Distribution
 
 ```toml
@@ -586,13 +585,17 @@ Based on mu and energy
 # Annotation (p129) — Angular Distribution Data formats
 
 ```toml
-connections = ["27d4d0b01fea"]
+connections = [
+    "27d4d0b01fea",
+    "34b82db28687",
+    "9694cfa3c243",
+]
 
 [kovan]
 id = "annotation-p129-angular-distribution-data-formats"
 kind = "annotation"
 created = "2026-12-16T13:59:57Z"
-modified = "2026-12-16T14:00:20Z"
+modified = "2026-12-17T01:47:22Z"
 
 [source]
 page = 129
@@ -605,3 +608,122 @@ region = [
 ```
 
 Angular Distribution Data formats
+
+# Annotation (p129) — LI - isotropic or not isotropic
+
+```toml
+[kovan]
+id = "annotation-p129-li-isotropic-or-not-isotropic"
+kind = "annotation"
+created = "2026-12-17T01:47:56Z"
+modified = "2026-12-17T01:47:56Z"
+
+[source]
+page = 129
+region = [
+    0.15250317752361298,
+    0.4193367660045624,
+    0.8878363370895386,
+    0.4763246476650238,
+]
+```
+
+LI - isotropic or not isotropic
+
+# Annotation (p130) — Legendre isotropic
+
+```toml
+connections = [
+    "eb10b0f2d1c2",
+    "97b2f7818946",
+]
+
+[kovan]
+id = "annotation-p130-legendre-isotropic"
+kind = "annotation"
+created = "2026-12-17T01:49:18Z"
+modified = "2026-12-17T01:52:07Z"
+
+[source]
+page = 130
+region = [
+    0.0839826688170433,
+    0.10108417272567749,
+    0.9284507036209106,
+    0.38269567489624023,
+]
+```
+
+Legendre isotropic
+# Annotation (p130) — Legendre anisotropic
+
+```toml
+connections = [
+    "928616a4fa02",
+    "44b9bc88fae5",
+]
+
+[kovan]
+id = "annotation-p130-legendre-anisotropic"
+kind = "annotation"
+created = "2026-12-17T01:49:28Z"
+modified = "2026-12-17T01:52:21Z"
+
+[source]
+page = 130
+region = [
+    0.09957876056432724,
+    0.40815359354019165,
+    0.9335159063339233,
+    0.6664784550666809,
+]
+```
+
+Legendre anisotropic
+# Annotation (p130) — Pure isotropic
+
+```toml
+connections = [
+    "d4dd99d2cacb",
+    "6ffe98d162ac",
+]
+
+[kovan]
+id = "annotation-p130-pure-isotropic"
+kind = "annotation"
+created = "2026-12-17T01:49:54Z"
+modified = "2026-12-17T01:52:37Z"
+
+[source]
+page = 130
+region = [
+    0.057830605655908585,
+    0.6756725907325745,
+    0.9412462711334229,
+    0.8289268016815186,
+]
+```
+
+Pure isotropic
+# Annotation (p131) — Hybrid Distribution (two energy range, anisotropic)
+
+```toml
+connections = ["399ec823bb1f"]
+
+[kovan]
+id = "annotation-p131-hybrid-distribution-two-energy-range-anisotropic"
+kind = "annotation"
+created = "2026-12-17T01:51:21Z"
+modified = "2026-12-17T01:51:31Z"
+
+[source]
+page = 131
+region = [
+    0.0917046070098877,
+    0.04566831514239311,
+    0.9510708451271057,
+    0.4820983409881592,
+]
+```
+
+Hybrid Distribution (two energy range, anisotropic)

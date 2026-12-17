@@ -1117,3 +1117,138 @@ source = "artifact:2018csewg#annotation-p47-shows-that-1-66-are-for-content-67-7
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format"
 kind = "implements"
 ```
+
+# relation: artifact:2018csewg#annotation-p129-angular-distribution-data-formats implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/ltt-types
+
+```toml
+[kovan]
+id = "34b82db28687"
+kind = "relation"
+created = "2026-12-17T01:45:31Z"
+modified = "2026-12-17T01:45:31Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p129-angular-distribution-data-formats"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/ltt-types"
+kind = "implements"
+```
+
+# relation: artifact:2018csewg#annotation-p129-angular-distribution-data-formats implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/ltt-types/ltt-3-hybrid/low-energy-legendre-high-energy-tabulated
+
+```toml
+[kovan]
+id = "9694cfa3c243"
+kind = "relation"
+created = "2026-12-17T01:47:22Z"
+modified = "2026-12-17T01:47:22Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p129-angular-distribution-data-formats"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/ltt-types/ltt-3-hybrid/low-energy-legendre-high-energy-tabulated"
+kind = "implements"
+```
+
+# relation: artifact:2018csewg#annotation-p131-hybrid-distribution-two-energy-range-anisotropic implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/li-isotropic-flag/li-0-anisotropic
+
+```toml
+[kovan]
+id = "399ec823bb1f"
+kind = "relation"
+created = "2026-12-17T01:51:31Z"
+modified = "2026-12-17T01:51:31Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p131-hybrid-distribution-two-energy-range-anisotropic"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/li-isotropic-flag/li-0-anisotropic"
+kind = "implements"
+```
+
+# relation: artifact:2018csewg#annotation-p130-legendre-isotropic implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/ltt-types/ltt-1-legendre-expansion-coeffs
+
+```toml
+[kovan]
+id = "eb10b0f2d1c2"
+kind = "relation"
+created = "2026-12-17T01:51:56Z"
+modified = "2026-12-17T01:51:56Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p130-legendre-isotropic"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/ltt-types/ltt-1-legendre-expansion-coeffs"
+kind = "implements"
+```
+
+# relation: artifact:2018csewg#annotation-p130-legendre-isotropic implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/li-isotropic-flag/li-0-anisotropic
+
+```toml
+[kovan]
+id = "97b2f7818946"
+kind = "relation"
+created = "2026-12-17T01:52:07Z"
+modified = "2026-12-17T01:52:07Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p130-legendre-isotropic"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/li-isotropic-flag/li-0-anisotropic"
+kind = "implements"
+```
+
+# relation: artifact:2018csewg#annotation-p130-legendre-anisotropic implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/li-isotropic-flag/li-0-anisotropic
+
+```toml
+[kovan]
+id = "928616a4fa02"
+kind = "relation"
+created = "2026-12-17T01:52:14Z"
+modified = "2026-12-17T01:52:14Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p130-legendre-anisotropic"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/li-isotropic-flag/li-0-anisotropic"
+kind = "implements"
+```
+
+# relation: artifact:2018csewg#annotation-p130-legendre-anisotropic implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/ltt-types/ltt-2-tabulated
+
+```toml
+[kovan]
+id = "44b9bc88fae5"
+kind = "relation"
+created = "2026-12-17T01:52:21Z"
+modified = "2026-12-17T01:52:21Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p130-legendre-anisotropic"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/ltt-types/ltt-2-tabulated"
+kind = "implements"
+```
+
+# relation: artifact:2018csewg#annotation-p130-pure-isotropic implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/ltt-types/ltt-0-isotropic
+
+```toml
+[kovan]
+id = "d4dd99d2cacb"
+kind = "relation"
+created = "2026-12-17T01:52:30Z"
+modified = "2026-12-17T01:52:30Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p130-pure-isotropic"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/ltt-types/ltt-0-isotropic"
+kind = "implements"
+```
+
+# relation: artifact:2018csewg#annotation-p130-pure-isotropic implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/li-isotropic-flag/li-1-isotropic
+
+```toml
+[kovan]
+id = "6ffe98d162ac"
+kind = "relation"
+created = "2026-12-17T01:52:37Z"
+modified = "2026-12-17T01:52:37Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p130-pure-isotropic"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/li-isotropic-flag/li-1-isotropic"
+kind = "implements"
+```

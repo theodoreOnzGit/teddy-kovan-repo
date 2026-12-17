@@ -1,0 +1,4 @@
+schema_version = 1
+id = "ltt-3-hybrid"
+kind = "topic"
+name = "LTT 3 hybrid"
