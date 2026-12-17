@@ -1523,3 +1523,48 @@ source = "artifact:wostowski2024study#fig-4-8"
 target = "collection:nuclear-engineering/pra-or-psa-probabilistic-safety-assessment/severe-accident/melcor"
 kind = "derived_from"
 ```
+
+# relation: artifact:2018csewg#annotation-p356-slbw-formulae-in-appendix-d-1 implements collection:nuclear-engineering/nuclear-data/resonance-representations/slbw
+
+```toml
+[kovan]
+id = "d03aad189ef9"
+kind = "relation"
+created = "2026-12-17T12:08:48Z"
+modified = "2026-12-17T12:08:48Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p356-slbw-formulae-in-appendix-d-1"
+target = "collection:nuclear-engineering/nuclear-data/resonance-representations/slbw"
+kind = "implements"
+```
+
+# relation: artifact:lane2011rmatrix#annotation-p3-breit-wigner-limitations supports collection:nuclear-engineering/nuclear-data/resonance-representations/slbw
+
+```toml
+[kovan]
+id = "fc7f199a9bb8"
+kind = "relation"
+created = "2026-12-17T12:12:27Z"
+modified = "2026-12-17T12:12:27Z"
+
+[relation]
+source = "artifact:lane2011rmatrix#annotation-p3-breit-wigner-limitations"
+target = "collection:nuclear-engineering/nuclear-data/resonance-representations/slbw"
+kind = "supports"
+```
+
+# relation: artifact:lane2011rmatrix#annotation-p5-r-matrix-theory-is-about-the-transition-states-of-the-nucleus supports collection:nuclear-engineering/nuclear-data/resonance-representations/reich-moore
+
+```toml
+[kovan]
+id = "09d2b48828b5"
+kind = "relation"
+created = "2026-12-17T12:13:32Z"
+modified = "2026-12-17T12:13:32Z"
+
+[relation]
+source = "artifact:lane2011rmatrix#annotation-p5-r-matrix-theory-is-about-the-transition-states-of-the-nucleus"
+target = "collection:nuclear-engineering/nuclear-data/resonance-representations/reich-moore"
+kind = "supports"
+```

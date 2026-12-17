@@ -39,3 +39,11 @@ target = "library:concept/nuclear-engineering/safety/accident-analysis/htgr-safe
 [[connection]]
 source = "library:concept/nuclear-engineering/nuclear-data/reaction-types-physical-concept"
 target = "library:concept/nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types-mt-format"
+
+[[connection]]
+source = "library:concept/physics/quantum-physics/schrodinger-eqn/interaction-probability"
+target = "library:concept/nuclear-engineering/nuclear-data/resonance-representations/slbw"
+
+[[connection]]
+source = "library:concept/physics/quantum-physics/schrodinger-eqn/interaction-probability"
+target = "library:concept/nuclear-engineering/nuclear-data/resonance-representations/reich-moore"

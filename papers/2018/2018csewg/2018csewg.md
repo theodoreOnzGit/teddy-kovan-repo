@@ -1113,3 +1113,26 @@ region = [
 MT Number Appendix B
 
 This is the FULL list of all MT numbers (Reaction Numbers)
+
+# Annotation (p356) — SLBW formulae in Appendix D.1
+
+```toml
+connections = ["d03aad189ef9"]
+
+[kovan]
+id = "annotation-p356-slbw-formulae-in-appendix-d-1"
+kind = "annotation"
+created = "2026-12-17T12:08:48Z"
+modified = "2026-12-17T12:08:48Z"
+
+[source]
+page = 356
+region = [
+    0.10985542833805084,
+    0.5824370980262756,
+    0.924271285533905,
+    0.7819085121154785,
+]
+```
+
+Formula is here, for resonance cross section

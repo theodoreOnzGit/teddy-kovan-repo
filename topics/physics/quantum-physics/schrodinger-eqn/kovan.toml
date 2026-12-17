@@ -1,0 +1,4 @@
+schema_version = 1
+id = "schrodinger-eqn"
+kind = "topic"
+name = "schrodinger eqn"
