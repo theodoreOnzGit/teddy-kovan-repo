@@ -1,0 +1,4 @@
+schema_version = 1
+id = "severe-accident"
+kind = "topic"
+name = "Severe accident"

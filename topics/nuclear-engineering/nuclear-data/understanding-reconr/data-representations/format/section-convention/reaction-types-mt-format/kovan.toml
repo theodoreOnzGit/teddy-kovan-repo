@@ -1,4 +1,4 @@
 schema_version = 1
 id = "reaction-types-mt"
 kind = "topic"
-name = "Reaction Types (MT)"
+name = "Reaction Types (MT format)"

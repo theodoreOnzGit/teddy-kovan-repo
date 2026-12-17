@@ -758,20 +758,7 @@ target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-
 kind = "related_to"
 ```
 
-# relation: artifact:2018csewg#annotation-p48-paragraph-shows-what-endf-mat-mt-and-mf contradicts artifact:2018csewg#annotation-p46-endf-uses-80-chacter-punchcard-format-due-to
 
-```toml
-[kovan]
-id = "0fd059cab681"
-kind = "relation"
-created = "2026-12-11T07:11:05Z"
-modified = "2026-12-15T01:51:27Z"
-
-[relation]
-source = "artifact:2018csewg#annotation-p48-paragraph-shows-what-endf-mat-mt-and-mf"
-target = "artifact:2018csewg#annotation-p46-endf-uses-80-chacter-punchcard-format-due-to"
-kind = "contradicts"
-```
 # relation: artifact:2018csewg#annotation-p50-for-any-new-section-we-always-have-a related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-header
 
 ```toml
@@ -863,21 +850,20 @@ target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-
 kind = "related_to"
 ```
 
-# relation: artifact:2018csewg#annotation-p51-send-record-end-fo-the-line-mat related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-send-record-end
+# relation: artifact:2018csewg#annotation-p51-send-record-end-fo-the-line-mat implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-send-record-end
 
 ```toml
 [kovan]
 id = "2ed7796448e5"
 kind = "relation"
 created = "2026-12-11T08:14:28Z"
-modified = "2026-12-11T08:14:28Z"
+modified = "2026-12-17T05:17:16Z"
 
 [relation]
 source = "artifact:2018csewg#annotation-p51-send-record-end-fo-the-line-mat"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/endf-send-record-end"
-kind = "related_to"
+kind = "implements"
 ```
-
 # relation: artifact:2018csewg#annotation-p122-mt1-total-cross-section supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt1-total
 
 ```toml
@@ -885,11 +871,11 @@ kind = "related_to"
 id = "10fb72d4da94"
 kind = "relation"
 created = "2026-12-11T08:16:49Z"
-modified = "2026-12-17T02:39:11Z"
+modified = "2026-12-17T05:51:51Z"
 
 [relation]
 source = "artifact:2018csewg#annotation-p122-mt1-total-cross-section"
-target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt1-total"
+target = "collection:nuclear-engineering/nuclear-data/reaction-types-physical-concept/mt1-total"
 kind = "supports"
 ```
 # relation: artifact:2018csewg#annotation-p123-elastic-xs-mt2 supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt2-elastic
@@ -899,11 +885,11 @@ kind = "supports"
 id = "02a46c5a86e2"
 kind = "relation"
 created = "2026-12-11T08:18:12Z"
-modified = "2026-12-17T02:39:00Z"
+modified = "2026-12-17T05:51:51Z"
 
 [relation]
 source = "artifact:2018csewg#annotation-p123-elastic-xs-mt2"
-target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt2-elastic"
+target = "collection:nuclear-engineering/nuclear-data/reaction-types-physical-concept/mt2-elastic"
 kind = "supports"
 ```
 # relation: artifact:2018csewg#annotation-p123-nonelastic-xs related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt3-nonelastic-anything-besides-elastic-scattering
@@ -913,14 +899,13 @@ kind = "supports"
 id = "25509dd47baf"
 kind = "relation"
 created = "2026-12-11T08:20:10Z"
-modified = "2026-12-11T08:20:10Z"
+modified = "2026-12-17T05:51:51Z"
 
 [relation]
 source = "artifact:2018csewg#annotation-p123-nonelastic-xs"
-target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt3-nonelastic-anything-besides-elastic-scattering"
+target = "collection:nuclear-engineering/nuclear-data/reaction-types-physical-concept/mt3-nonelastic-anything-besides-elastic-scattering"
 kind = "related_to"
 ```
-
 # relation: artifact:2018csewg#annotation-p122-shows-that-mt-3-is-total-minus-elastic supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt3-nonelastic-anything-besides-elastic-scattering
 
 ```toml
@@ -928,14 +913,13 @@ kind = "related_to"
 id = "922e92ab175f"
 kind = "relation"
 created = "2026-12-11T08:21:22Z"
-modified = "2026-12-11T08:21:22Z"
+modified = "2026-12-17T05:51:51Z"
 
 [relation]
 source = "artifact:2018csewg#annotation-p122-shows-that-mt-3-is-total-minus-elastic"
-target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt3-nonelastic-anything-besides-elastic-scattering"
+target = "collection:nuclear-engineering/nuclear-data/reaction-types-physical-concept/mt3-nonelastic-anything-besides-elastic-scattering"
 kind = "supports"
 ```
-
 # relation: artifact:2018csewg#annotation-p123-mt4-stands-for-total-inelastic-with-mt51-90-describing related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt-4-and-others-inelastic-xs
 
 ```toml
@@ -943,14 +927,13 @@ kind = "supports"
 id = "4140d060f899"
 kind = "relation"
 created = "2026-12-11T08:23:59Z"
-modified = "2026-12-11T08:23:59Z"
+modified = "2026-12-17T05:51:51Z"
 
 [relation]
 source = "artifact:2018csewg#annotation-p123-mt4-stands-for-total-inelastic-with-mt51-90-describing"
-target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt-4-and-others-inelastic-xs"
+target = "collection:nuclear-engineering/nuclear-data/reaction-types-physical-concept/mt-4-and-others-inelastic-xs"
 kind = "related_to"
 ```
-
 # relation: artifact:2018csewg#annotation-p124-mt-18-total-fission-19-21-is-first-chance-second related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt18-fission-sum-of-first-second-third
 
 ```toml
@@ -958,14 +941,13 @@ kind = "related_to"
 id = "45ddd40851ec"
 kind = "relation"
 created = "2026-12-11T08:53:47Z"
-modified = "2026-12-11T08:53:47Z"
+modified = "2026-12-17T05:51:51Z"
 
 [relation]
 source = "artifact:2018csewg#annotation-p124-mt-18-total-fission-19-21-is-first-chance-second"
-target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt18-fission-sum-of-first-second-third"
+target = "collection:nuclear-engineering/nuclear-data/reaction-types-physical-concept/mt18-fission-sum-of-first-second-third"
 kind = "related_to"
 ```
-
 # relation: artifact:2018csewg#annotation-p125-charged-particle-mt600-849-n-p-n-d-n-alpha-n-t-n related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt600-849-charged-particle
 
 ```toml
@@ -973,14 +955,13 @@ kind = "related_to"
 id = "2ef95901ffea"
 kind = "relation"
 created = "2026-12-11T08:55:53Z"
-modified = "2026-12-11T08:55:53Z"
+modified = "2026-12-17T05:51:51Z"
 
 [relation]
 source = "artifact:2018csewg#annotation-p125-charged-particle-mt600-849-n-p-n-d-n-alpha-n-t-n"
-target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt600-849-charged-particle"
+target = "collection:nuclear-engineering/nuclear-data/reaction-types-physical-concept/mt600-849-charged-particle"
 kind = "related_to"
 ```
-
 # relation: artifact:2018csewg#table-14 related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types
 
 ```toml
@@ -988,14 +969,13 @@ kind = "related_to"
 id = "98b66ba31491"
 kind = "relation"
 created = "2026-12-11T09:01:38Z"
-modified = "2026-12-11T09:01:38Z"
+modified = "2026-12-17T05:51:51Z"
 
 [relation]
 source = "artifact:2018csewg#table-14"
-target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types"
+target = "collection:nuclear-engineering/nuclear-data/reaction-types-physical-concept"
 kind = "related_to"
 ```
-
 # relation: artifact:2018csewg#annotation-p37-mt102-absorption-or-radiative-capture related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt102-absorption-radiative-capture
 
 ```toml
@@ -1003,14 +983,13 @@ kind = "related_to"
 id = "e27db269f22f"
 kind = "relation"
 created = "2026-12-11T09:02:37Z"
-modified = "2026-12-11T09:02:37Z"
+modified = "2026-12-17T05:51:51Z"
 
 [relation]
 source = "artifact:2018csewg#annotation-p37-mt102-absorption-or-radiative-capture"
-target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types/mt102-absorption-radiative-capture"
+target = "collection:nuclear-engineering/nuclear-data/reaction-types-physical-concept/mt102-absorption-radiative-capture"
 kind = "related_to"
 ```
-
 # relation: artifact:2018csewg#annotation-p118-filetype-mf-3-file-3-describes-reaction-cross-sections related_to collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections
 
 ```toml
@@ -1442,4 +1421,78 @@ modified = "2026-12-17T03:01:27Z"
 source = "artifact:2018csewg#annotation-p78-lrf-7-r-matrix-limited"
 target = "collection:nuclear-engineering/nuclear-data/resonance-representations/reich-moore-limited"
 kind = "implements"
+```
+
+# relation: artifact:2018csewg#annotation-p8-chf-is-important supports collection:nuclear-engineering/thermal-hydraullics/chf
+
+```toml
+[kovan]
+id = "944f1416ccc5"
+kind = "relation"
+created = "2026-12-17T05:28:07Z"
+modified = "2026-12-17T05:41:42Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p8-chf-is-important"
+target = "collection:nuclear-engineering/thermal-hydraullics/chf"
+kind = "supports"
+```
+
+# relation: artifact:2018csewg#annotation-p339-mt-number-appendix-b-this-is-the-full supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types
+
+```toml
+[kovan]
+id = "537b4b6a25cf"
+kind = "relation"
+created = "2026-12-17T05:46:38Z"
+modified = "2026-12-17T05:51:51Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p339-mt-number-appendix-b-this-is-the-full"
+target = "collection:nuclear-engineering/nuclear-data/reaction-types-physical-concept"
+kind = "supports"
+```
+# relation: artifact:2018csewg#annotation-p339-mt-number-appendix-b-this-is-the-full supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/reaction-types-mt
+
+```toml
+[kovan]
+id = "43742eb4dc24"
+kind = "relation"
+created = "2026-12-17T05:46:49Z"
+modified = "2026-12-17T05:51:25Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p339-mt-number-appendix-b-this-is-the-full"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types-mt-format"
+kind = "supports"
+```
+
+# relation: artifact:wostowski2024study#figure-4-1-left derived_from collection:nuclear-engineering/pra/severe-accident/melcor
+
+```toml
+[kovan]
+id = "4d133000359b"
+kind = "relation"
+created = "2026-12-17T06:10:18Z"
+modified = "2026-12-17T06:10:18Z"
+
+[relation]
+source = "artifact:wostowski2024study#figure-4-1-left"
+target = "collection:nuclear-engineering/pra/severe-accident/melcor"
+kind = "derived_from"
+```
+
+# relation: artifact:wostowski2024study#figure-4-1-right-with-natural-circulation-modelling derived_from collection:nuclear-engineering/pra/severe-accident/melcor
+
+```toml
+[kovan]
+id = "fb9b025fe6ea"
+kind = "relation"
+created = "2026-12-17T06:21:16Z"
+modified = "2026-12-17T06:21:16Z"
+
+[relation]
+source = "artifact:wostowski2024study#figure-4-1-right-with-natural-circulation-modelling"
+target = "collection:nuclear-engineering/pra/severe-accident/melcor"
+kind = "derived_from"
 ```

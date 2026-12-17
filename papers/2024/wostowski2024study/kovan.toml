@@ -1,0 +1,12 @@
+schema_version = 1
+id = "wostowski2024study"
+kind = "paper"
+
+[source]
+access = "restricted"
+storage = "local"
+pdf = "../../../literature/proprietary/wostowski2024study.pdf"
+repo = "proprietary"
+
+[classification]
+topics = ["unsorted"]

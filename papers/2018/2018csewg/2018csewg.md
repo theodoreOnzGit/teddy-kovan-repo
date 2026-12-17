@@ -9,6 +9,28 @@ modified = "2026-12-17T01:42:31Z"
 ```
 
 ## Summary
+# Annotation (p8) — CHF is important
+
+```toml
+connections = ["944f1416ccc5"]
+
+[kovan]
+id = "annotation-p8-chf-is-important"
+kind = "annotation"
+created = "2026-12-17T05:27:41Z"
+modified = "2026-12-17T05:28:07Z"
+
+[source]
+page = 8
+region = [
+    0.08394621312618256,
+    0.32437819242477417,
+    0.986149787902832,
+    0.5905255079269409,
+]
+```
+
+CHF is important
 # Table 4
 
 ```toml
@@ -1063,3 +1085,31 @@ region = [
 ```
 
 Reactions other than two body - use lab system
+
+# Annotation (p339) — MT Number Appendix B This is the FULL
+
+```toml
+connections = [
+    "537b4b6a25cf",
+    "43742eb4dc24",
+]
+
+[kovan]
+id = "annotation-p339-mt-number-appendix-b-this-is-the-full"
+kind = "annotation"
+created = "2026-12-17T05:46:23Z"
+modified = "2026-12-17T05:46:49Z"
+
+[source]
+page = 339
+region = [
+    0.07467643916606903,
+    0.16450349986553192,
+    0.9221316576004028,
+    0.5307281017303467,
+]
+```
+
+MT Number Appendix B
+
+This is the FULL list of all MT numbers (Reaction Numbers)
