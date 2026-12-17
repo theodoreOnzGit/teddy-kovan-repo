@@ -1281,3 +1281,77 @@ source = "artifact:2018csewg#annotation-p131-two-body-centre-of-mass"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/frame-of-reference/two-body-centre-of-mass"
 kind = "supports"
 ```
+
+# relation: artifact:2018csewg#annotation-p119-energy-range-1e-5-ev-to-20-mev supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections/energy-range
+
+```toml
+[kovan]
+id = "cf7f5a8916fd"
+kind = "relation"
+created = "2026-12-17T02:18:36Z"
+modified = "2026-12-17T02:18:36Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p119-energy-range-1e-5-ev-to-20-mev"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections/energy-range"
+kind = "supports"
+```
+
+# relation: artifact:2018csewg#annotation-p118-qm-mass-difference-q-value implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections/q-values/qm
+
+```toml
+[kovan]
+id = "8a14855b2018"
+kind = "relation"
+created = "2026-12-17T02:22:21Z"
+modified = "2026-12-17T02:23:43Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p118-qm-mass-difference-q-value"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections/q-values/qm-ground-state-q-value"
+kind = "implements"
+```
+# relation: artifact:2018csewg#annotation-p118-qi-reaction-q-value-for-given-mt implements collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections/q-values/qi
+
+```toml
+[kovan]
+id = "6d5e89aa2fa6"
+kind = "relation"
+created = "2026-12-17T02:22:36Z"
+modified = "2026-12-17T02:23:54Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p118-qi-reaction-q-value-for-given-mt"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections/q-values/qi-excited-state-q-value"
+kind = "implements"
+```
+
+# relation: artifact:2018csewg#annotation-p120-qm-qi-excited-state-energy supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections/q-values/qm-qi-excited-state-energy
+
+```toml
+[kovan]
+id = "0d83527aa805"
+kind = "relation"
+created = "2026-12-17T02:25:43Z"
+modified = "2026-12-17T02:25:43Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p120-qm-qi-excited-state-energy"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections/q-values/qm-qi-excited-state-energy"
+kind = "supports"
+```
+
+# relation: artifact:2018csewg#beryllium-alpha-12c-n-example supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections/q-values/qm-qi-excited-state-energy
+
+```toml
+[kovan]
+id = "96f31a692aa0"
+kind = "relation"
+created = "2026-12-17T02:28:37Z"
+modified = "2026-12-17T02:28:37Z"
+
+[relation]
+source = "artifact:2018csewg#beryllium-alpha-12c-n-example"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-3-cross-sections/q-values/qm-qi-excited-state-energy"
+kind = "supports"
+```

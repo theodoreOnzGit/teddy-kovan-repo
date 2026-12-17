@@ -303,11 +303,13 @@ First two numbers of the HEADER section
 # Annotation (p118) — QI - reaction Q value for given MT
 
 ```toml
+connections = ["6d5e89aa2fa6"]
+
 [kovan]
 id = "annotation-p118-qi-reaction-q-value-for-given-mt"
 kind = "annotation"
 created = "2026-12-11T07:59:47Z"
-modified = "2026-12-11T07:59:47Z"
+modified = "2026-12-17T02:22:36Z"
 
 [source]
 page = 118
@@ -320,15 +322,16 @@ region = [
 ```
 
 QI - reaction Q value for given MT
-
 # Annotation (p118) — QM - Mass difference Q value
 
 ```toml
+connections = ["8a14855b2018"]
+
 [kovan]
 id = "annotation-p118-qm-mass-difference-q-value"
 kind = "annotation"
 created = "2026-12-11T08:00:08Z"
-modified = "2026-12-11T08:15:28Z"
+modified = "2026-12-17T02:22:21Z"
 
 [source]
 page = 118
@@ -362,6 +365,114 @@ region = [
 
 Shows the structure of MF=3 section
 
+# Annotation (p119) — Energy Range 1e-5 eV to 20 MeV
+
+```toml
+connections = ["cf7f5a8916fd"]
+
+[kovan]
+id = "annotation-p119-energy-range-1e-5-ev-to-20-mev"
+kind = "annotation"
+created = "2026-12-17T02:18:06Z"
+modified = "2026-12-17T02:18:36Z"
+
+[source]
+page = 119
+region = [
+    0.12010751664638519,
+    0.55615234375,
+    0.9265791773796082,
+    0.6402617692947388,
+]
+```
+
+Energy Range 1e-5 eV to 20 MeV
+# Annotation (p120) — 3.3.2 Q-values Guidance on how Q values are
+
+```toml
+[kovan]
+id = "annotation-p120-3-3-2-q-values-guidance-on-how-q-values-are"
+kind = "annotation"
+created = "2026-12-17T02:21:16Z"
+modified = "2026-12-17T02:21:16Z"
+
+[source]
+page = 120
+region = [
+    0.09167512506246567,
+    0.27887311577796936,
+    0.9198217391967773,
+    0.43786850571632385,
+]
+```
+
+3.3.2 Q-values
+
+Guidance on how Q values are to be
+
+# Annotation (p120) — QM = QI + Excited state energy
+
+```toml
+connections = ["0d83527aa805"]
+
+[kovan]
+id = "annotation-p120-qm-qi-excited-state-energy"
+kind = "annotation"
+created = "2026-12-17T02:25:01Z"
+modified = "2026-12-17T02:25:43Z"
+
+[source]
+page = 120
+region = [
+    0.110230453312397,
+    0.4378974735736847,
+    0.9089387059211731,
+    0.5768030881881714,
+]
+```
+
+QM = QI + Excited state energy
+# Beryllium + alpha -> 12C + n example
+
+```toml
+connections = ["96f31a692aa0"]
+
+[kovan]
+id = "beryllium-alpha-12c-n-example"
+kind = "digitised_table"
+created = "2026-12-17T02:28:08Z"
+modified = "2026-12-17T02:28:37Z"
+
+[source]
+page = 120
+region = [
+    0.2650020122528076,
+    0.698114812374115,
+    0.7771841287612915,
+    0.8382659554481506,
+]
+
+[extraction]
+method = "pdf_native"
+figure = "Beryllium + alpha -> 12C + n example"
+digitised_by = "teddy0 via kovan (gui, table grid, every value entered by hand)"
+digitised_at = "2026-12-17T02:28:08Z"
+```
+
+### start of data series
+
+### Series: Beryllium + alpha -> 12C + n example
+
+```csv
+Reaction,QM,QI,EX,MT
+"^9Be(α,n0)^12C",5.702,5.702,0.000,50
+"^9Be(α,n1)^12C",5.702,1.263,4.439,51
+"^9Be(α,n2)^12C(3α)",-1.573,-1.952,7.654,52
+"^9Be(α,n3)^12C(3α)",-1.573,-3.939,9.641,53
+"^9Be(α,n )^12C(3α)",-1.573,-1.573,,91
+```
+
+### end of series
 # Annotation (p122) — MT1 total cross section
 
 ```toml

@@ -1,0 +1,4 @@
+schema_version = 1
+id = "qm"
+kind = "topic"
+name = "QM - Ground State Q value"

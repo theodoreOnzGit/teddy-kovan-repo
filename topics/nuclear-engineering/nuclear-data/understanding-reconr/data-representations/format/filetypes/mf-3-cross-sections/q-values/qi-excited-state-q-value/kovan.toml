@@ -1,0 +1,4 @@
+schema_version = 1
+id = "qi"
+kind = "topic"
+name = "QI - Excited State Q value"

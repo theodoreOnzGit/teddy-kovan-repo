@@ -1,0 +1,4 @@
+schema_version = 1
+id = "qm-qi-excited-state-energy"
+kind = "topic"
+name = "QM = QI + excited state energy"
