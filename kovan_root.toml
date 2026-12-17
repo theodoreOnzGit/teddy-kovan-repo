@@ -25,6 +25,16 @@ name = "open-literature-agentic"
 path = "literature/open-literature-agentic"
 remote = "https://github.com/theodoreOnzGit/open-literature-agentic.git"
 
+[[repos.open]]
+name = "open-literature-agentic"
+path = "literature/open-literature-agentic"
+remote = "https://github.com/theodoreOnzGit/open-literature-agentic.git"
+
+[[repos.proprietary]]
+name = "closed-literature-agentic"
+path = "literature/closed-literature-agentic"
+remote = "https://github.com/theodoreOnzGit/closed-literature-agentic.git"
+
 [[repos.proprietary]]
 name = "closed-literature-agentic"
 path = "literature/closed-literature-agentic"
