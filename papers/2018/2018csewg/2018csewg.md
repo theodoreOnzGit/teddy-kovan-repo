@@ -727,3 +727,48 @@ region = [
 ```
 
 Hybrid Distribution (two energy range, anisotropic)
+
+# Annotation (p131) — Two body - Centre of Mass
+
+```toml
+connections = ["492467d737b6"]
+
+[kovan]
+id = "annotation-p131-two-body-centre-of-mass"
+kind = "annotation"
+created = "2026-12-17T01:54:19Z"
+modified = "2026-12-17T01:55:18Z"
+
+[source]
+page = 131
+region = [
+    0.10485680401325226,
+    0.545817494392395,
+    0.8865451812744141,
+    0.5709798336029053,
+]
+```
+
+Two body - Centre of Mass
+# Annotation (p131) — Reactions other than two body - use lab
+
+```toml
+connections = ["f663e3d8d058"]
+
+[kovan]
+id = "annotation-p131-reactions-other-than-two-body-use-lab"
+kind = "annotation"
+created = "2026-12-17T01:54:43Z"
+modified = "2026-12-17T01:55:08Z"
+
+[source]
+page = 131
+region = [
+    0.11480632424354553,
+    0.567880392074585,
+    0.8893049955368042,
+    0.614692211151123,
+]
+```
+
+Reactions other than two body - use lab system

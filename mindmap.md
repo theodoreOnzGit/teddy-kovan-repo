@@ -1252,3 +1252,32 @@ source = "artifact:2018csewg#annotation-p130-pure-isotropic"
 target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/li-isotropic-flag/li-1-isotropic"
 kind = "implements"
 ```
+
+# relation: artifact:2018csewg#annotation-p131-reactions-other-than-two-body-use-lab supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/frame-of-reference/reactions-lab
+
+```toml
+[kovan]
+id = "f663e3d8d058"
+kind = "relation"
+created = "2026-12-17T01:55:08Z"
+modified = "2026-12-17T01:55:31Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p131-reactions-other-than-two-body-use-lab"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/frame-of-reference/reactions-lab"
+kind = "supports"
+```
+# relation: artifact:2018csewg#annotation-p131-two-body-centre-of-mass supports collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/frame-of-reference/two-body-centre-of-mass
+
+```toml
+[kovan]
+id = "492467d737b6"
+kind = "relation"
+created = "2026-12-17T01:55:18Z"
+modified = "2026-12-17T01:55:24Z"
+
+[relation]
+source = "artifact:2018csewg#annotation-p131-two-body-centre-of-mass"
+target = "collection:nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/filetypes/mf-4-angular-distribution/frame-of-reference/two-body-centre-of-mass"
+kind = "supports"
+```
