@@ -8,3 +8,6 @@
 	path = literature/standard-corpus
 	url = https://github.com/theodoreOnzGit/reactor-literature.git
 	branch = main
+[submodule "literature/open-literature-agentic"]
+	path = literature/open-literature-agentic
+	url = https://github.com/theodoreOnzGit/open-literature-agentic.git

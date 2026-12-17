@@ -19,3 +19,8 @@ remote = "https://github.com/theodoreOnzGit/propreitrary-literature-theodore.git
 [corpora]
 open_remote = "https://github.com/theodoreOnzGit/reactor-literature.git"
 proprietary_remote = "https://github.com/theodoreOnzGit/propreitrary-literature-theodore.git"
+
+[[repos.open]]
+name = "open-literature-agentic"
+path = "literature/open-literature-agentic"
+remote = "https://github.com/theodoreOnzGit/open-literature-agentic.git"

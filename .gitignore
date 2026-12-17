@@ -9,3 +9,6 @@
 *.tmp
 *.swp
 *~
+
+# Further corpus repositories ([repos] in kovan_root.toml)
+/literature/open-literature-agentic/
