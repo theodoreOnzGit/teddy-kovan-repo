@@ -10,7 +10,7 @@ corpus = "wash-1400"
 
 [classification]
 topics = [
-    "nuclear-engineering/pra",
+    "nuclear-engineering/pra-or-psa-probabilistic-safety-assessment",
     "nuclear-engineering/safety/severe-accidents",
     "nuclear-engineering/safety/source-term",
     "nuclear-engineering/reactor-systems/lwr",
