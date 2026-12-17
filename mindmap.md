@@ -1474,7 +1474,7 @@ kind = "supports"
 id = "4d133000359b"
 kind = "relation"
 created = "2026-12-17T06:10:18Z"
-modified = "2026-12-17T08:07:13Z"
+modified = "2026-12-17T08:21:24Z"
 
 [relation]
 source = "artifact:wostowski2024study#figure-4-1-left"
@@ -1488,7 +1488,7 @@ kind = "derived_from"
 id = "fb9b025fe6ea"
 kind = "relation"
 created = "2026-12-17T06:21:16Z"
-modified = "2026-12-17T08:07:13Z"
+modified = "2026-12-17T08:21:24Z"
 
 [relation]
 source = "artifact:wostowski2024study#figure-4-1-right-with-natural-circulation-modelling"
@@ -1502,7 +1502,7 @@ kind = "derived_from"
 id = "c40dcdb00956"
 kind = "relation"
 created = "2026-12-17T07:28:52Z"
-modified = "2026-12-17T08:07:13Z"
+modified = "2026-12-17T08:21:24Z"
 
 [relation]
 source = "artifact:wostowski2024study#fig-4-3-left-without-natural-circ-modelling"
@@ -1516,7 +1516,7 @@ kind = "derived_from"
 id = "25cf7be58785"
 kind = "relation"
 created = "2026-12-17T07:45:08Z"
-modified = "2026-12-17T08:07:13Z"
+modified = "2026-12-17T08:21:24Z"
 
 [relation]
 source = "artifact:wostowski2024study#fig-4-8"
