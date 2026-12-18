@@ -1,0 +1,12 @@
+schema_version = 1
+id = "2003htr10"
+kind = "paper"
+
+[source]
+access = "restricted"
+storage = "local"
+pdf = '..\..\..\literature\proprietary\2003htr10.pdf'
+repo = "proprietary"
+
+[classification]
+topics = ["unsorted"]

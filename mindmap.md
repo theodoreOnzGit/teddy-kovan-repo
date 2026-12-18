@@ -1718,3 +1718,33 @@ source = "artifact:zwiebach2018quantum#annotation-p1-factorisation-of-solutions-
 target = "collection:physics/quantum-physics/schrodinger-eqn/time-independent/solution/product-solution-separate-variables"
 kind = "implements"
 ```
+
+# relation: artifact:2003htr10#fig-6 validates collection:nuclear-engineering/reactor-systems/htgr/pebble-bed/test-reactors/htr10/neutronics-benchmarks
+
+```toml
+[kovan]
+id = "11cc63d352dd"
+kind = "relation"
+created = "2026-12-18T08:18:57Z"
+modified = "2026-12-18T08:18:57Z"
+
+[relation]
+source = "artifact:2003htr10#fig-6"
+target = "collection:nuclear-engineering/reactor-systems/htgr/pebble-bed/test-reactors/htr10/neutronics-benchmarks"
+kind = "validates"
+```
+
+# relation: artifact:2003htr10#table-3 implements collection:nuclear-engineering/reactor-systems/htgr/pebble-bed/test-reactors/htr10/neutronics-benchmarks/mcnp
+
+```toml
+[kovan]
+id = "b35941ad7859"
+kind = "relation"
+created = "2026-12-18T08:19:16Z"
+modified = "2026-12-18T08:19:16Z"
+
+[relation]
+source = "artifact:2003htr10#table-3"
+target = "collection:nuclear-engineering/reactor-systems/htgr/pebble-bed/test-reactors/htr10/neutronics-benchmarks/mcnp"
+kind = "implements"
+```

@@ -33,10 +33,6 @@ source = "library:concept/nuclear-engineering/scientific-computing/codes/triso-a
 target = "library:concept/nuclear-engineering/fuel-and-materials/triso"
 
 [[connection]]
-source = "library:concept/nuclear-engineering/reactor-systems/htgr/pebble-bed/test-reactors"
-target = "library:concept/nuclear-engineering/safety/accident-analysis/htgr-safety/htr-10"
-
-[[connection]]
 source = "library:concept/nuclear-engineering/nuclear-data/reaction-types-physical-concept"
 target = "library:concept/nuclear-engineering/nuclear-data/understanding-reconr/data-representations/format/section-convention/reaction-types-mt-format"
 
