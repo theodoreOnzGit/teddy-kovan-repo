@@ -1643,3 +1643,63 @@ source = "artifact:zwiebach2013quantum#annotation-p3-eq-1-14"
 target = "collection:physics/quantum-physics/schrodinger-eqn/bra-ket-notation/ket-column-vector"
 kind = "implements"
 ```
+
+# relation: artifact:zwiebach2018quantum#annotation-p1-just-a-reminder-that-hamiltonian-is-related-to-energy-balance related_to collection:physics/quantum-physics/schrodinger-eqn/energy-balance/hamiltonian/sum-of-potential-energy-and-kinetic-energy
+
+```toml
+[kovan]
+id = "5a7a93533a2b"
+kind = "relation"
+created = "2026-12-18T05:47:10Z"
+modified = "2026-12-18T05:47:10Z"
+
+[relation]
+source = "artifact:zwiebach2018quantum#annotation-p1-just-a-reminder-that-hamiltonian-is-related-to-energy-balance"
+target = "collection:physics/quantum-physics/schrodinger-eqn/energy-balance/hamiltonian/sum-of-potential-energy-and-kinetic-energy"
+kind = "related_to"
+```
+
+# relation: artifact:zwiebach2018quantum#annotation-p1-time-dependent-perturbation-of-hamiltonian related_to collection:physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory/add-a-small-disturbance-to-solution-and-see-how-it-evolves
+
+```toml
+[kovan]
+id = "5adf8eb9ce4a"
+kind = "relation"
+created = "2026-12-18T05:49:16Z"
+modified = "2026-12-18T05:49:16Z"
+
+[relation]
+source = "artifact:zwiebach2018quantum#annotation-p1-time-dependent-perturbation-of-hamiltonian"
+target = "collection:physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory/add-a-small-disturbance-to-solution-and-see-how-it-evolves"
+kind = "related_to"
+```
+
+# relation: artifact:zwiebach2018quantum#annotation-p1-perturbation-applied-to-space-independent-part-of-schrodinger related_to collection:physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory/add-a-small-disturbance-to-solution-and-see-how-it-evolves
+
+```toml
+[kovan]
+id = "6fb3e16cb35d"
+kind = "relation"
+created = "2026-12-18T05:51:03Z"
+modified = "2026-12-18T05:51:03Z"
+
+[relation]
+source = "artifact:zwiebach2018quantum#annotation-p1-perturbation-applied-to-space-independent-part-of-schrodinger"
+target = "collection:physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory/add-a-small-disturbance-to-solution-and-see-how-it-evolves"
+kind = "related_to"
+```
+
+# relation: artifact:zwiebach2018quantum#annotation-p1-eigenstates-are-eigenfunctions-used-to-describe-quantum-states related_to collection:physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory/eigenfunctions-are-kinds-of-solutions/eigenstates-are-eigenfunctions-used-to-describe-quantum-states
+
+```toml
+[kovan]
+id = "8ebf2e4150dd"
+kind = "relation"
+created = "2026-12-18T05:56:09Z"
+modified = "2026-12-18T05:56:09Z"
+
+[relation]
+source = "artifact:zwiebach2018quantum#annotation-p1-eigenstates-are-eigenfunctions-used-to-describe-quantum-states"
+target = "collection:physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory/eigenfunctions-are-kinds-of-solutions/eigenstates-are-eigenfunctions-used-to-describe-quantum-states"
+kind = "related_to"
+```
