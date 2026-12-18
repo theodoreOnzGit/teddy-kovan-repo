@@ -1568,3 +1568,78 @@ source = "artifact:lane2011rmatrix#annotation-p5-r-matrix-theory-is-about-the-tr
 target = "collection:nuclear-engineering/nuclear-data/resonance-representations/reich-moore"
 kind = "supports"
 ```
+
+# relation: artifact:wostowski2024study#figure-4-6 derived_from collection:nuclear-engineering/pra-or-psa-probabilistic-safety-assessment/severe-accident/melcor
+
+```toml
+[kovan]
+id = "b9cd828ebc95"
+kind = "relation"
+created = "2026-12-18T05:15:39Z"
+modified = "2026-12-18T05:15:39Z"
+
+[relation]
+source = "artifact:wostowski2024study#figure-4-6"
+target = "collection:nuclear-engineering/pra-or-psa-probabilistic-safety-assessment/severe-accident/melcor"
+kind = "derived_from"
+```
+
+# relation: artifact:wostowski2024study#figure-4-6 derived_from collection:nuclear-engineering/pra-or-psa-probabilistic-safety-assessment/severe-accident/melcor
+
+```toml
+[kovan]
+id = "07cb6d7c47e6"
+kind = "relation"
+created = "2026-12-18T05:15:52Z"
+modified = "2026-12-18T05:15:52Z"
+
+[relation]
+source = "artifact:wostowski2024study#figure-4-6"
+target = "collection:nuclear-engineering/pra-or-psa-probabilistic-safety-assessment/severe-accident/melcor"
+kind = "derived_from"
+```
+
+# relation: artifact:zwiebach2013quantum#annotation-p3-bra-ket-is-like-dot-product implements collection:physics/quantum-physics/schrodinger-eqn/bra-ket-notation
+
+```toml
+[kovan]
+id = "30d3d2ca2d93"
+kind = "relation"
+created = "2026-12-18T05:35:35Z"
+modified = "2026-12-18T05:35:35Z"
+
+[relation]
+source = "artifact:zwiebach2013quantum#annotation-p3-bra-ket-is-like-dot-product"
+target = "collection:physics/quantum-physics/schrodinger-eqn/bra-ket-notation"
+kind = "implements"
+```
+
+# relation: artifact:zwiebach2013quantum#annotation-p3-eq-1-14 implements collection:physics/quantum-physics/schrodinger-eqn/bra-ket-notation/bra-row-vector
+
+```toml
+[kovan]
+id = "fabdeec4ad66"
+kind = "relation"
+created = "2026-12-18T05:41:52Z"
+modified = "2026-12-18T05:41:52Z"
+
+[relation]
+source = "artifact:zwiebach2013quantum#annotation-p3-eq-1-14"
+target = "collection:physics/quantum-physics/schrodinger-eqn/bra-ket-notation/bra-row-vector"
+kind = "implements"
+```
+
+# relation: artifact:zwiebach2013quantum#annotation-p3-eq-1-14 implements collection:physics/quantum-physics/schrodinger-eqn/bra-ket-notation/ket-column-vector
+
+```toml
+[kovan]
+id = "1593884fa690"
+kind = "relation"
+created = "2026-12-18T05:42:12Z"
+modified = "2026-12-18T05:42:12Z"
+
+[relation]
+source = "artifact:zwiebach2013quantum#annotation-p3-eq-1-14"
+target = "collection:physics/quantum-physics/schrodinger-eqn/bra-ket-notation/ket-column-vector"
+kind = "implements"
+```

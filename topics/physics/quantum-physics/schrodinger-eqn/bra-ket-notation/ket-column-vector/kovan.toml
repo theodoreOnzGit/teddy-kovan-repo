@@ -1,0 +1,4 @@
+schema_version = 1
+id = "ket-column-vector"
+kind = "topic"
+name = "ket = column vector"

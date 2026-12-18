@@ -1,0 +1,12 @@
+schema_version = 1
+id = "zwiebach2013quantum"
+kind = "paper"
+
+[source]
+access = "restricted"
+storage = "local"
+pdf = "../../../literature/proprietary/zwiebach2013quantum.pdf"
+repo = "proprietary"
+
+[classification]
+topics = ["unsorted"]

@@ -1,0 +1,12 @@
+schema_version = 1
+id = "zwiebach2018quantum"
+kind = "paper"
+
+[source]
+access = "restricted"
+storage = "local"
+pdf = "../../../literature/proprietary/zwiebach2018quantum.pdf"
+repo = "proprietary"
+
+[classification]
+topics = ["unsorted"]
