@@ -1,0 +1,4 @@
+schema_version = 1
+id = "hermitian-is-self-adjoint-square-matrix"
+kind = "topic"
+name = "hermitian is self adjoint square matrix"

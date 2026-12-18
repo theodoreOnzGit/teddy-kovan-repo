@@ -1,0 +1,4 @@
+schema_version = 1
+id = "proof"
+kind = "topic"
+name = "applicability to schrodinger eqn"
