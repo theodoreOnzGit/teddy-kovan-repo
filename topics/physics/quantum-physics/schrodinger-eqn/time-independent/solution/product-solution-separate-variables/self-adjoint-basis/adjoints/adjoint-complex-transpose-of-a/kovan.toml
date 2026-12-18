@@ -1,0 +1,4 @@
+schema_version = 1
+id = "adjoint-complex-transpose-of-a"
+kind = "topic"
+name = "adjoint = complex transpose of A"

@@ -1703,3 +1703,18 @@ source = "artifact:zwiebach2018quantum#annotation-p1-eigenstates-are-eigenfuncti
 target = "collection:physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory/eigenfunctions-are-kinds-of-solutions/eigenstates-are-eigenfunctions-used-to-describe-quantum-states"
 kind = "related_to"
 ```
+
+# relation: artifact:zwiebach2018quantum#annotation-p1-factorisation-of-solutions-product-solution implements collection:physics/quantum-physics/schrodinger-eqn/time-independent/solution/product-solution-separate-variables
+
+```toml
+[kovan]
+id = "1020e620d040"
+kind = "relation"
+created = "2026-12-18T05:59:02Z"
+modified = "2026-12-18T05:59:02Z"
+
+[relation]
+source = "artifact:zwiebach2018quantum#annotation-p1-factorisation-of-solutions-product-solution"
+target = "collection:physics/quantum-physics/schrodinger-eqn/time-independent/solution/product-solution-separate-variables"
+kind = "implements"
+```

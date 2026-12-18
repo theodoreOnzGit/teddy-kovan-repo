@@ -97,3 +97,26 @@ region = [
     0.6171727776527405,
 ]
 ```
+
+# Annotation (p1) — Factorisation of solutions (product solution)
+
+```toml
+connections = ["1020e620d040"]
+
+[kovan]
+id = "annotation-p1-factorisation-of-solutions-product-solution"
+kind = "annotation"
+created = "2026-12-18T05:59:02Z"
+modified = "2026-12-18T05:59:02Z"
+
+[source]
+page = 1
+region = [
+    0.34217989444732666,
+    0.5856603384017944,
+    0.8176326155662537,
+    0.6195236444473267,
+]
+```
+
+Schrodinger equation again with separation of variables, via factorisation.

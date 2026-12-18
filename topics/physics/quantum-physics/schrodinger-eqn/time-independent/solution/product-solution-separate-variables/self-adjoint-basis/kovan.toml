@@ -1,0 +1,4 @@
+schema_version = 1
+id = "self-adjoint-basis"
+kind = "topic"
+name = "self-adjoint basis"
