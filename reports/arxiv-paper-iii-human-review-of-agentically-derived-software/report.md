@@ -525,3 +525,303 @@ modified = "2026-12-17T03:29:29+00:00"
 file = "data/htgr-pic.png"
 role = "dataset"
 ```
+
+# Interesting findings
+
+```toml
+[kovan]
+id = "n37"
+kind = "note"
+created = "2026-12-18T07:09:35+00:00"
+modified = "2026-12-18T07:09:35+00:00"
+
+[report]
+role = "node"
+section = "results_discussion"
+slot = 0
+```
+
+# Going Code first with TRISO ATOPs port was hard
+
+```toml
+[kovan]
+id = "n42"
+kind = "note"
+created = "2026-12-18T07:10:00+00:00"
+modified = "2026-12-18T07:10:00+00:00"
+
+[report]
+parent = "n37"
+role = "node"
+section = "results_discussion"
+```
+
+# Try direct function by function comparison
+
+```toml
+[kovan]
+id = "n48"
+kind = "note"
+created = "2026-12-18T07:12:01+00:00"
+modified = "2026-12-18T07:12:16+00:00"
+
+[report]
+parent = "n42"
+role = "node"
+section = "results_discussion"
+```
+
+# using KOVAN to review and stamp was unwieldy, stamping was slow as it checked the git state of the repository
+
+```toml
+[kovan]
+id = "n56"
+kind = "note"
+created = "2026-12-18T07:15:37+00:00"
+modified = "2026-12-18T07:16:07+00:00"
+
+[report]
+parent = "n48"
+role = "node"
+section = "results_discussion"
+```
+
+# neovim + Rust language server protocol was faster. But Rust Glancer was preferred over Rust Analyzer due to large memory requirements for Rust Analzyer to inspect Outram park.
+
+```toml
+[kovan]
+id = "n57"
+kind = "note"
+created = "2026-12-18T07:16:07+00:00"
+modified = "2026-12-18T07:17:08+00:00"
+
+[report]
+parent = "n48"
+role = "node"
+section = "results_discussion"
+```
+
+# Neovim also allowed for python source inspection when it came to TRISO ATOPS.
+
+```toml
+[kovan]
+id = "n58"
+kind = "note"
+created = "2026-12-18T07:17:12+00:00"
+modified = "2026-12-18T07:17:28+00:00"
+
+[report]
+parent = "n48"
+role = "node"
+section = "results_discussion"
+```
+
+# Despite this, source code first function by function review was found to be cumbersome, and I was unsure what was being translated, confusing
+
+```toml
+[kovan]
+id = "n49"
+kind = "note"
+created = "2026-12-18T07:12:16+00:00"
+modified = "2026-12-18T07:17:53+00:00"
+
+[report]
+parent = "n42"
+role = "node"
+section = "results_discussion"
+```
+
+# Situation improved with literature first approach, understanding equations and such
+
+```toml
+[kovan]
+id = "n50"
+kind = "note"
+created = "2026-12-18T07:12:38+00:00"
+modified = "2026-12-18T07:13:05+00:00"
+
+[report]
+parent = "n42"
+role = "node"
+section = "results_discussion"
+```
+
+# Going Literature first with NJOY and OpenMC was easier, more tractable
+
+```toml
+[kovan]
+id = "n43"
+kind = "note"
+created = "2026-12-18T07:10:14+00:00"
+modified = "2026-12-18T07:10:14+00:00"
+
+[report]
+parent = "n37"
+role = "node"
+section = "results_discussion"
+```
+
+# use of KOVAN to build concept maps with existing literature helpful
+
+```toml
+[kovan]
+id = "n52"
+kind = "note"
+created = "2026-12-18T07:13:26+00:00"
+modified = "2026-12-18T07:13:40+00:00"
+
+[report]
+parent = "n43"
+role = "node"
+section = "results_discussion"
+```
+
+# Studied quantum mechanics, MIT OCW for Briet Wigner foundations,
+
+```toml
+[kovan]
+id = "n53"
+kind = "note"
+created = "2026-12-18T07:13:40+00:00"
+modified = "2026-12-18T07:14:13+00:00"
+
+[report]
+parent = "n43"
+role = "node"
+section = "results_discussion"
+```
+
+# Studied and revised mathematical notation required for understanding Dirac notation, Bra-Ket notation, jargon such as Hamiltonian, Hermitian, adjoint and self adjoint matrices.
+
+```toml
+[kovan]
+id = "n54"
+kind = "note"
+created = "2026-12-18T07:14:16+00:00"
+modified = "2026-12-18T07:15:04+00:00"
+
+[report]
+parent = "n43"
+role = "node"
+section = "results_discussion"
+```
+
+# Foundations required to understand resonance formalisms and RECONR
+
+```toml
+[kovan]
+id = "n55"
+kind = "note"
+created = "2026-12-18T07:15:06+00:00"
+modified = "2026-12-18T07:15:26+00:00"
+
+[report]
+parent = "n43"
+role = "node"
+section = "results_discussion"
+```
+
+# The bigger picture
+
+```toml
+[kovan]
+id = "n38"
+kind = "note"
+created = "2026-12-18T07:09:35+00:00"
+modified = "2026-12-18T07:09:35+00:00"
+
+[report]
+role = "node"
+section = "results_discussion"
+slot = 1
+```
+
+# Human code review will be a bottleneck in agentic software development
+
+```toml
+[kovan]
+id = "n44"
+kind = "note"
+created = "2026-12-18T07:10:36+00:00"
+modified = "2026-12-18T07:10:36+00:00"
+
+[report]
+parent = "n38"
+role = "node"
+section = "results_discussion"
+```
+
+# We therefore need to find means to reduce the bottleneck without compromising quality and accountability
+
+```toml
+[kovan]
+id = "n45"
+kind = "note"
+created = "2026-12-18T07:10:55+00:00"
+modified = "2026-12-18T07:10:55+00:00"
+
+[report]
+parent = "n38"
+role = "node"
+section = "results_discussion"
+```
+
+# Need to find best ways of reviewing software
+
+```toml
+[kovan]
+id = "n46"
+kind = "note"
+created = "2026-12-18T07:11:09+00:00"
+modified = "2026-12-18T07:11:09+00:00"
+
+[report]
+parent = "n38"
+role = "node"
+section = "results_discussion"
+```
+
+# Where the results apply
+
+```toml
+[kovan]
+id = "n39"
+kind = "note"
+created = "2026-12-18T07:09:35+00:00"
+modified = "2026-12-18T07:09:35+00:00"
+
+[report]
+role = "node"
+section = "results_discussion"
+slot = 2
+```
+
+# Limits and improvements
+
+```toml
+[kovan]
+id = "n40"
+kind = "note"
+created = "2026-12-18T07:09:35+00:00"
+modified = "2026-12-18T07:09:35+00:00"
+
+[report]
+role = "node"
+section = "results_discussion"
+slot = 3
+```
+
+# Next steps
+
+```toml
+[kovan]
+id = "n41"
+kind = "note"
+created = "2026-12-18T07:09:35+00:00"
+modified = "2026-12-18T07:09:35+00:00"
+
+[report]
+role = "node"
+section = "results_discussion"
+slot = 4
+```
