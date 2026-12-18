@@ -63,7 +63,7 @@ connections = ["6fb3e16cb35d"]
 id = "annotation-p1-perturbation-applied-to-space-independent-part-of-schrodinger"
 kind = "annotation"
 created = "2026-12-18T05:51:03Z"
-modified = "2026-12-18T05:51:03Z"
+modified = "2026-12-18T08:33:51Z"
 
 [source]
 page = 1
@@ -76,7 +76,7 @@ region = [
 ```
 
 perturbation theory applied to schrodinger...
-
+equation 4.1.2
 # Annotation (p1) — Eigenstates are eigenfunctions used to describe quantum states
 
 ```toml
@@ -120,3 +120,52 @@ region = [
 ```
 
 Schrodinger equation again with separation of variables, via factorisation.
+
+# Annotation (p2) — interaction picture of QM 4.1.1
+
+```toml
+connections = ["68fc860be4ad"]
+
+[kovan]
+id = "annotation-p2-interaction-picture-of-qm-4-1-1"
+kind = "annotation"
+created = "2026-12-18T08:38:11Z"
+modified = "2026-12-18T08:38:11Z"
+
+[source]
+page = 2
+region = [
+    0.17032897472381592,
+    0.41424572467803955,
+    0.9390162825584412,
+    0.5018033385276794,
+]
+```
+
+Helps solve perturbation theory
+
+# Annotation (p4) — Orthonormal basis, very similar to strum liuoville
+
+```toml
+connections = ["acbb83bc25e3"]
+
+[kovan]
+id = "annotation-p4-orthonormal-basis-very-similar-to-strum-liuoville"
+kind = "annotation"
+created = "2026-12-18T09:00:23Z"
+modified = "2026-12-18T09:00:23Z"
+
+[source]
+page = 4
+region = [
+    0.17421695590019226,
+    0.10423410683870316,
+    0.9285902976989746,
+    0.1752430647611618,
+]
+```
+
+bra-ket notation, the right side are | psi > are column vectors
+This effectively represents all the basis vectors. 
+
+I also see bra-ket notation is shorthand and defined here

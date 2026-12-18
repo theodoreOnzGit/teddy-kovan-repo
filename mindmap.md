@@ -1748,3 +1748,33 @@ source = "artifact:2003htr10#table-3"
 target = "collection:nuclear-engineering/reactor-systems/htgr/pebble-bed/test-reactors/htr10/neutronics-benchmarks/mcnp"
 kind = "implements"
 ```
+
+# relation: artifact:zwiebach2018quantum#annotation-p2-interaction-picture-of-qm-4-1-1 related_to collection:physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory/interaction-picture
+
+```toml
+[kovan]
+id = "68fc860be4ad"
+kind = "relation"
+created = "2026-12-18T08:38:11Z"
+modified = "2026-12-18T08:38:11Z"
+
+[relation]
+source = "artifact:zwiebach2018quantum#annotation-p2-interaction-picture-of-qm-4-1-1"
+target = "collection:physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory/interaction-picture"
+kind = "related_to"
+```
+
+# relation: artifact:zwiebach2018quantum#annotation-p4-orthonormal-basis-very-similar-to-strum-liuoville implements collection:physics/quantum-physics/schrodinger-eqn/time-independent/solution/product-solution-separate-variables/self-adjoint-basis/orthogonal-dot-products-becomes-series-solution
+
+```toml
+[kovan]
+id = "acbb83bc25e3"
+kind = "relation"
+created = "2026-12-18T09:00:23Z"
+modified = "2026-12-18T09:00:23Z"
+
+[relation]
+source = "artifact:zwiebach2018quantum#annotation-p4-orthonormal-basis-very-similar-to-strum-liuoville"
+target = "collection:physics/quantum-physics/schrodinger-eqn/time-independent/solution/product-solution-separate-variables/self-adjoint-basis/orthogonal-dot-products-becomes-series-solution"
+kind = "implements"
+```
