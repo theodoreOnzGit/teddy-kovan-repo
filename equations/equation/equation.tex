@@ -8,7 +8,7 @@ $$ i \hbar \frac{\partial \Psi(x,t)}{\partial t} = \hat{H} \Psi (x,t) $$
 
 For 1D
 
-$$ \hat{H} = - \frac{\hbar}{2m} \frac{\partial^2}{\partial x^2} + V(x) $$
+$$ \hat{H} = - \frac{\hbar^2}{2m} \frac{\partial^2}{\partial x^2} + V(x) $$
 
 $\hat{H}$ is called the Hamiltonian, representing kinetic energy and potential energy.
 
@@ -24,14 +24,14 @@ $$ i \hbar \psi(x)\frac{\partial  T(t)}{\partial t} = \hat{H} \psi(x) T(t) $$
 Of course, we'll probably have to expand the hamiltonian:
 
 $$ i \hbar \psi(x)\frac{\partial  T(t)}{\partial t} = 
-- \frac{\hbar}{2m} \frac{\partial^2}{\partial x^2} \psi(x) T(t)
+- \frac{\hbar^2}{2m} \frac{\partial^2}{\partial x^2} \psi(x) T(t)
 + V(x)  \psi(x) T(t) 
 $$
 
 
 $$ 
 i \hbar \psi(x)\frac{\partial  T(t)}{\partial t} = 
-- T(t) \frac{\hbar}{2m} \frac{\partial^2}{\partial x^2} \psi(x) 
+- T(t) \frac{\hbar^2}{2m} \frac{\partial^2}{\partial x^2} \psi(x) 
 + V(x)  \psi(x) T(t) 
 $$
 
@@ -42,7 +42,7 @@ Moving $T(t)$ to the side,
 
 $$ 
 i \hbar \frac{1}{T(t)} \frac{\partial  T(t)}{\partial t} = 
-  \frac{1}{\psi(x)} \left( -\frac{\hbar}{2m} \frac{\partial^2}{\partial x^2} \psi(x) 
+  \frac{1}{\psi(x)} \left( -\frac{\hbar^2}{2m} \frac{\partial^2}{\partial x^2} \psi(x) 
 + V(x)  \psi(x)
 \right)
 $$
@@ -129,4 +129,8 @@ But how does the wave packet "decay" from the centre spot?
 The trick here is to use spectral analysis.
 
 If we have a proper wave packet shape, we can adjust the weights $c_n (t)$
+
+How can we make sense of this?
+Normally, strum Liouville equations are time independent...
+Even in heat conduction cases, we see exponential decay rather than wave packets with $c_n(t)$.
 \end{document}
