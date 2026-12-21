@@ -1,0 +1,4 @@
+schema_version = 1
+id = "fuel-coolability"
+kind = "topic"
+name = "fuel-coolability"

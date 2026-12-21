@@ -1,0 +1,17 @@
+schema_version = 1
+id = "meyer2013fuel"
+kind = "paper"
+
+[source]
+access = "open"
+storage = "local"
+pdf = '..\..\..\literature\standard-corpus\kovan-standard-open-corpus\nrc\ML13028A421.pdf'
+corpus = "nureg-km-0004"
+
+[classification]
+topics = [
+    "02-nuclear-safety/fuel-system-design/fuel-rod-failure",
+    "02-nuclear-safety/fuel-system-design/reactivity-initiated-accident-criteria",
+    "02-nuclear-safety/fuel-system-design/fuel-coolability",
+    "02-nuclear-safety/accident-analysis/decrease-in-reactor-coolant-inventory",
+]

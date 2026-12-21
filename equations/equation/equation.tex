@@ -13,4 +13,101 @@ $$ \hat{H} = - \frac{\hbar}{2m} \frac{\partial^2}{\partial x^2} + V(x) $$
 $\hat{H}$ is called the Hamiltonian, representing kinetic energy and potential energy.
 
 \section{Product Solution}
+
+$$ \Psi(x,t) = \psi(x) T(t)$$
+
+Substitution yields
+
+$$ i \hbar \frac{\partial \psi(x) T(t)}{\partial t} = \hat{H} \psi(x) T(t) $$
+$$ i \hbar \psi(x)\frac{\partial  T(t)}{\partial t} = \hat{H} \psi(x) T(t) $$
+
+Of course, we'll probably have to expand the hamiltonian:
+
+$$ i \hbar \psi(x)\frac{\partial  T(t)}{\partial t} = 
+- \frac{\hbar}{2m} \frac{\partial^2}{\partial x^2} \psi(x) T(t)
++ V(x)  \psi(x) T(t) 
+$$
+
+
+$$ 
+i \hbar \psi(x)\frac{\partial  T(t)}{\partial t} = 
+- T(t) \frac{\hbar}{2m} \frac{\partial^2}{\partial x^2} \psi(x) 
++ V(x)  \psi(x) T(t) 
+$$
+
+
+
+Moving $T(t)$ to the side,
+
+
+$$ 
+i \hbar \frac{1}{T(t)} \frac{\partial  T(t)}{\partial t} = 
+  \frac{1}{\psi(x)} \left( -\frac{\hbar}{2m} \frac{\partial^2}{\partial x^2} \psi(x) 
++ V(x)  \psi(x)
+\right)
+$$
+
+
+$$ 
+i \hbar \frac{1}{T(t)} \frac{\partial  T(t)}{\partial t} = 
+  \frac{1}{\psi(x)} \hat{H} \psi(x)
+$$
+
+$$ 
+i \hbar \frac{1}{T(t)} \frac{\partial  T(t)}{\partial t} = 
+  \frac{1}{\psi(x)} \hat{H} \psi(x)
+$$
+Now we introduce the eigenvalue
+
+
+$$ 
+i \hbar \frac{1}{T(t)} \frac{\partial  T(t)}{\partial t} = 
+  \frac{1}{\psi(x)} \hat{H} \psi(x) = E
+$$
+
+Thus we arrive at:
+
+$$ 
+i \hbar \frac{1}{T(t)} \frac{\partial  T(t)}{\partial t} =  E
+$$
+
+$$ 
+\frac{1}{\psi(x)} \hat{H} \psi(x) = E
+$$
+
+$$ 
+ \hat{H} \psi(x) = E \psi(x)
+$$
+
+
+\section{Time Independent solution}
+Given superposition, we can then have many solutions for the time-independent eigenvalue:
+
+$$ 
+ \hat{H} \psi_n(x) = E \psi_n(x)
+$$
+
+This is just simple harmonic motion
+
+\section{Time dependent solution}
+
+
+$$ 
+i \hbar \frac{1}{T(t)} \frac{\partial  T(t)}{\partial t} =  E
+$$
+$$ 
+ \frac{1}{T(t)} \frac{\partial  T(t)}{\partial t} =  \frac{E}{i \hbar}
+$$
+
+Given that $i^3 = -i $ and $i^4 = 1$
+$$ 
+ \frac{1}{T(t)} \frac{\partial  T(t)}{\partial t} =  -i \frac{E}{\hbar}
+$$
+$$ 
+ \frac{\partial  T(t)}{\partial t} =  - \frac{E i}{\hbar} T(t)
+$$
+
+We see a complex exponential form, where we get exp from ln, so that:
+
+$$T(t) = \exp(-i E t/\hbar)$$
 \end{document}

@@ -1,0 +1,4 @@
+schema_version = 1
+id = "fuel-rod-failure"
+kind = "topic"
+name = "fuel-rod-failure"
