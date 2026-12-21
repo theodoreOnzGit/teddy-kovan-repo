@@ -1,0 +1,15 @@
+schema_version = 1
+id = "hori2026burnup"
+kind = "paper"
+
+[source]
+access = "open"
+storage = "local"
+pdf = "../../../literature/standard-corpus/kovan-standard-open-corpus/physor-2026/physor2026-206-hori-pod-burnup-httr.pdf"
+corpus = "hori2026physor"
+
+[classification]
+topics = [
+    "16-nuclear-fuel-cycle/fuel-depletion/depletion-solvers",
+    "02-nuclear-safety/nuclear-design/core-configurations/prismatic",
+]

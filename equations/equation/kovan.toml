@@ -1,0 +1,7 @@
+schema_version = 1
+id = "equation"
+kind = "equation"
+name = "Schrodinger Eqn"
+
+[classification]
+topics = ["physics/quantum-physics/schrodinger-eqn/time-independent"]

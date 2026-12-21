@@ -86,7 +86,7 @@ section = "narrative"
 id = "n28"
 kind = "note"
 created = "2026-12-16T07:17:29+00:00"
-modified = "2026-12-16T07:18:22+00:00"
+modified = "2026-12-21T02:26:23+00:00"
 
 [report]
 parent = "n25"
@@ -721,6 +721,25 @@ role = "node"
 section = "results_discussion"
 ```
 
+# A good starting point was full agentic V&V - HTR-10 pebble bed case was working and found to match RMC and MCNP to within 1000pcm
+
+```toml
+[kovan]
+id = "n59"
+kind = "note"
+created = "2026-12-21T02:35:41+00:00"
+modified = "2026-12-21T02:38:16+00:00"
+
+[[relation]]
+target = "#d1"
+kind = "supports"
+
+[report]
+parent = "n43"
+role = "node"
+section = "results_discussion"
+```
+
 # The bigger picture
 
 ```toml
@@ -824,4 +843,18 @@ modified = "2026-12-18T07:09:35+00:00"
 role = "node"
 section = "results_discussion"
 slot = 4
+```
+
+# Schrodinger equation
+
+```toml
+[kovan]
+id = "d3"
+kind = "note"
+created = "2026-12-21T03:40:39+00:00"
+modified = "2026-12-21T03:52:14+00:00"
+
+[report]
+file = "data/equation-1.tex"
+role = "dataset"
 ```
