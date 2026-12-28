@@ -1711,14 +1711,13 @@ kind = "related_to"
 id = "1020e620d040"
 kind = "relation"
 created = "2026-12-18T05:59:02Z"
-modified = "2026-12-18T05:59:02Z"
+modified = "2026-12-28T06:09:17Z"
 
 [relation]
 source = "artifact:zwiebach2018quantum#annotation-p1-factorisation-of-solutions-product-solution"
-target = "collection:physics/quantum-physics/schrodinger-eqn/time-independent/solution/product-solution-separate-variables"
+target = "collection:physics/quantum-physics/schrodinger-eqn/time-independent-hamiltonian/solution/product-solution-separate-variables"
 kind = "implements"
 ```
-
 # relation: artifact:2003htr10#fig-6 validates collection:nuclear-engineering/reactor-systems/htgr/pebble-bed/test-reactors/htr10/neutronics-benchmarks
 
 ```toml
@@ -1771,10 +1770,10 @@ kind = "related_to"
 id = "acbb83bc25e3"
 kind = "relation"
 created = "2026-12-18T09:00:23Z"
-modified = "2026-12-18T09:00:23Z"
+modified = "2026-12-28T06:09:17Z"
 
 [relation]
 source = "artifact:zwiebach2018quantum#annotation-p4-orthonormal-basis-very-similar-to-strum-liuoville"
-target = "collection:physics/quantum-physics/schrodinger-eqn/time-independent/solution/product-solution-separate-variables/self-adjoint-basis/orthogonal-dot-products-becomes-series-solution"
+target = "collection:physics/quantum-physics/schrodinger-eqn/time-independent-hamiltonian/solution/product-solution-separate-variables/spectral-theory-of-self-adjoint-operators/orthogonal-dot-products-becomes-series-solution"
 kind = "implements"
 ```

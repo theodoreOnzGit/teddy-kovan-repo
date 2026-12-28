@@ -1,0 +1,10 @@
+schema_version = 1
+id = "baeznoethers"
+kind = "paper"
+
+[source]
+access = "restricted"
+storage = "local"
+
+[classification]
+topics = ["physics/quantum-physics/schrodinger-eqn/time-independent-hamiltonian/solution/product-solution-separate-variables/noether-s-theorem-time-symmetry"]

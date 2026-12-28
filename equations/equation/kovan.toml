@@ -4,4 +4,4 @@ kind = "equation"
 name = "Schrodinger Eqn"
 
 [classification]
-topics = ["physics/quantum-physics/schrodinger-eqn/time-independent"]
+topics = ["physics/quantum-physics/schrodinger-eqn/time-independent-hamiltonian"]
