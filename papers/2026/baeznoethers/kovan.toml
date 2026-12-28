@@ -7,4 +7,4 @@ access = "restricted"
 storage = "local"
 
 [classification]
-topics = ["physics/quantum-physics/schrodinger-eqn/time-independent-hamiltonian/solution/product-solution-separate-variables/noether-s-theorem-time-symmetry"]
+topics = ["physics/quantum-physics/schrodinger-eqn/interaction-probability/symmetry/noether-s-theorem/time-translation-symmetry-gives-rise-to-conservation-of-energy-etc/noether-s-theorem-time-symmetry"]

@@ -1777,3 +1777,18 @@ source = "artifact:zwiebach2018quantum#annotation-p4-orthonormal-basis-very-simi
 target = "collection:physics/quantum-physics/schrodinger-eqn/time-independent-hamiltonian/solution/product-solution-separate-variables/spectral-theory-of-self-adjoint-operators/orthogonal-dot-products-becomes-series-solution"
 kind = "implements"
 ```
+
+# relation: artifact:zwiebach2018quantum#annotation-p1-chapter-4-time-dependent-perturbation-theory supports collection:physics/quantum-physics/schrodinger-eqn/time-dependent-perturbation-theory
+
+```toml
+[kovan]
+id = "d4e187d4c295"
+kind = "relation"
+created = "2026-12-28T06:34:33Z"
+modified = "2026-12-28T06:34:33Z"
+
+[relation]
+source = "artifact:zwiebach2018quantum#annotation-p1-chapter-4-time-dependent-perturbation-theory"
+target = "collection:physics/quantum-physics/schrodinger-eqn/time-dependent-perturbation-theory"
+kind = "supports"
+```

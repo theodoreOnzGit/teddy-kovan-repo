@@ -1,0 +1,14 @@
+% Written in KOVAN. Compiles on its own: pdflatex <file>.tex
+\documentclass[varwidth=40em,border=10pt]{standalone}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\begin{document}
+Born rule:
+$$P(x,t) = \Psi^*(x,t) \Psi(x,t) $$
+Where $\Psi(x,t)$ and $\Psi^*(x,t)$ are wavefunction and its complex conjugate respectively
+
+It is common to normalise
+$$ \int_{-\infty}^\infty \Psi^*(x,t) \Psi(x,t) dx = 1 $$
+so that
+$$ \int_{-\infty}^{\infty} P(x,t) dx = 1 $$
+\end{document}

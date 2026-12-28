@@ -1,0 +1,7 @@
+schema_version = 1
+id = "equation-2"
+kind = "equation"
+name = "Born Rule equation (psi star psi)"
+
+[classification]
+topics = ["physics/quantum-physics/schrodinger-eqn/interaction-probability/born-rule"]

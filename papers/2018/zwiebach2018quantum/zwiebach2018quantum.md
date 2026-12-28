@@ -121,6 +121,28 @@ region = [
 
 Schrodinger equation again with separation of variables, via factorisation.
 
+# Annotation (p1) — Chapter 4 - Time Dependent Perturbation Theory
+
+```toml
+connections = ["d4e187d4c295"]
+
+[kovan]
+id = "annotation-p1-chapter-4-time-dependent-perturbation-theory"
+kind = "annotation"
+created = "2026-12-28T06:34:20Z"
+modified = "2026-12-28T06:34:33Z"
+
+[source]
+page = 1
+region = [
+    0.08289481699466705,
+    0.24143841862678528,
+    0.7642720341682434,
+    0.35265496373176575,
+]
+```
+
+Chapter 4 - Time Dependent Perturbation Theory
 # Annotation (p2) — interaction picture of QM 4.1.1
 
 ```toml

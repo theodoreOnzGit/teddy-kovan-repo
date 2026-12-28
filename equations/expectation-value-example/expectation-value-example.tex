@@ -1,0 +1,29 @@
+% Written in KOVAN. Compiles on its own: pdflatex <file>.tex
+\documentclass[varwidth=40em,border=10pt]{standalone}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\begin{document}
+With born rule:
+
+$$ \int_{-\infty}^{\infty} \Psi^* (x,t) \Psi(x,t)  dx  = 1 $$
+$$ \int_{-\infty}^{\infty} p(x,t)  dx  = 1 $$
+
+Now, for expectation value, we use the probability distribution function
+
+$$ \int_{-\infty}^{\infty} p(x,t) x dx = \braket{x} $$
+
+Using born rule, we can substitute:
+
+$$ \int_{-\infty}^{\infty} \Psi^* (x,t) \Psi(x,t) x dx = \braket{x} $$
+
+
+It is common to see therefore:
+
+
+$$ \int_{-\infty}^{\infty} \Psi^* (x,t) x\Psi(x,t)  dx = \braket{x} $$
+
+Or in bra-ket notation
+$$ \bra{\Psi} x \ket{\Psi} = \int_{-\infty}^{\infty} \Psi^* (x,t) x\Psi(x,t)  dx  = \braket{x} $$
+
+The bra-ket notation will be used a lot.
+\end{document}

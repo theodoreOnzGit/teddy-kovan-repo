@@ -1,0 +1,7 @@
+schema_version = 1
+id = "expectation-value-example"
+kind = "equation"
+name = "Expectation value example"
+
+[classification]
+topics = ["physics/quantum-physics/schrodinger-eqn/interaction-probability/wave-overlap"]
