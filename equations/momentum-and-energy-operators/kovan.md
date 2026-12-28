@@ -5,7 +5,7 @@
 id = "momentum-and-energy-operators"
 kind = "formula"
 created = "2026-12-28T08:15:44+00:00"
-modified = "2026-12-28T08:29:21+00:00"
+modified = "2026-12-28T08:30:41+00:00"
 file = "momentum-and-energy-operators.tex"
 ```
 

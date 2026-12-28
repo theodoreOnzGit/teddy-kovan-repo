@@ -9,4 +9,4 @@ pdf = "../../../literature/proprietary/zwiebach2018quantum.pdf"
 repo = "proprietary"
 
 [classification]
-topics = ["unsorted"]
+topics = ["physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory"]

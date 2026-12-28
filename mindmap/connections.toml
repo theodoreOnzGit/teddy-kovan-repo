@@ -47,3 +47,7 @@ target = "library:concept/nuclear-engineering/nuclear-data/resonance-representat
 [[connection]]
 source = "library:concept/physics/quantum-physics/schrodinger-eqn/time-independent-hamiltonian/solution/product-solution-separate-variables"
 target = "library:concept/physics/quantum-physics/schrodinger-eqn/interaction-probability/symmetry/noether-s-theorem/time-translation-symmetry-gives-rise-to-conservation-of-energy-etc/noether-s-theorem-time-symmetry"
+
+[[connection]]
+source = "library:concept/physics/quantum-physics/schrodinger-eqn/time-dependent-perturbation-theory"
+target = "library:concept/physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory"
