@@ -1,0 +1,7 @@
+schema_version = 1
+id = "equation-3"
+kind = "equation"
+name = "De Broglie, Planck and Einstein"
+
+[classification]
+topics = ["physics/quantum-physics/schrodinger-eqn/wave-nature-of-matter"]

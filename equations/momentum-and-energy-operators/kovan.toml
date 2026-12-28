@@ -1,0 +1,7 @@
+schema_version = 1
+id = "momentum-and-energy-operators"
+kind = "equation"
+name = "Momentum and Energy Operators"
+
+[classification]
+topics = ["physics/quantum-physics/schrodinger-eqn/wave-nature-of-matter"]

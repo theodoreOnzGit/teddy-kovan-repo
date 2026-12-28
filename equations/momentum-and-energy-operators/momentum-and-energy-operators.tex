@@ -1,0 +1,59 @@
+% Written in KOVAN. Compiles on its own: pdflatex <file>.tex
+\documentclass[varwidth=40em,border=10pt]{standalone}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\begin{document}
+Now, how does wave nature of matter get us to momentum and energy operators?
+
+This is a rather ad-hoc derivation which sheds some light and helps develop intuition,
+we start with:
+
+$$ E = \hbar \omega $$
+$$ p = \hbar k $$
+
+But in schrodinger's eqn, we have:
+
+$$ \Psi(x,t) = A e^{i (kx - \omega t)} $$
+
+Let's try obtaining from the equation the various terms, 
+
+
+\section{Energy operator via $\partial_t$}
+$$ \frac{\partial}{\partial t} \Psi(x,t) = \frac{\partial}{\partial t}A e^{i (kx - \omega t)} 
+= -i\omega \Psi(x,t) $$
+
+
+
+$$ \frac{\partial}{\partial t} \Psi(x,t)  = -i\omega \Psi(x,t) $$
+
+If we were to "massage the equation to get $\hbar \omega$
+$$ \frac{1}{-i}\frac{\partial}{\partial t} \Psi(x,t)  = \omega \Psi(x,t) $$
+$$ \frac{\hbar}{-i}\frac{\partial}{\partial t} \Psi(x,t)  = \hbar \omega \Psi(x,t) $$
+$$ i\hbar \frac{\partial}{\partial t} \Psi(x,t)  = \hbar \omega \Psi(x,t) $$
+
+Substituting $E = \hbar \omega$:
+$$ i \hbar \frac{\partial}{\partial t} \Psi(x,t)  = E \Psi(x,t) $$
+
+It thus is natural that the energy differential operator is:
+
+$$ i \hbar \frac{\partial}{\partial t} $$
+
+\section{Momentum operator via $\partial_x$}
+We can do something similar so that we obtain the momentum operator
+
+$$ \frac{\partial}{\partial x} \Psi(x,t) = \frac{\partial}{\partial x}A e^{i (kx - \omega t)} 
+= ik \Psi(x,t) $$
+
+$$ \frac{\partial}{\partial x} \Psi(x,t) =  ik \Psi(x,t) $$
+$$ \hbar \frac{\partial}{\partial x} \Psi(x,t) =  i \hbar k \Psi(x,t) $$
+$$ \frac{1}{i} \hbar \frac{\partial}{\partial x} \Psi(x,t) =   \hbar k \Psi(x,t) $$
+$$ -i \hbar \frac{\partial}{\partial x} \Psi(x,t) =   \hbar k \Psi(x,t) $$
+
+Substitute $p = \hbar k$:
+
+$$ -i \hbar \frac{\partial}{\partial x} \Psi(x,t) =   p \Psi(x,t) $$
+
+It thus is natural that the momentum differential operator is:
+
+$$ -i \hbar \frac{\partial}{\partial x} $$
+\end{document}
