@@ -8,7 +8,7 @@ $$ i \hbar \frac{\partial \Psi(x,t)}{\partial t} = \hat{H} \Psi (x,t) $$
 
 For 1D
 
-$$ \hat{H} = - \frac{\hbar}{2m} \frac{\partial^2}{\partial x^2} + V(x) $$
+$$ \hat{H} = - \frac{\hbar^2}{2m} \frac{\partial^2}{\partial x^2} + V(x) $$
 
 $\hat{H}$ is called the Hamiltonian, representing kinetic energy and potential energy.
 
@@ -24,14 +24,14 @@ $$ i \hbar \psi(x)\frac{\partial  T(t)}{\partial t} = \hat{H} \psi(x) T(t) $$
 Of course, we'll probably have to expand the hamiltonian:
 
 $$ i \hbar \psi(x)\frac{\partial  T(t)}{\partial t} = 
-- \frac{\hbar}{2m} \frac{\partial^2}{\partial x^2} \psi(x) T(t)
+- \frac{\hbar^2}{2m} \frac{\partial^2}{\partial x^2} \psi(x) T(t)
 + V(x)  \psi(x) T(t) 
 $$
 
 
 $$ 
 i \hbar \psi(x)\frac{\partial  T(t)}{\partial t} = 
-- T(t) \frac{\hbar}{2m} \frac{\partial^2}{\partial x^2} \psi(x) 
+- T(t) \frac{\hbar^2}{2m} \frac{\partial^2}{\partial x^2} \psi(x) 
 + V(x)  \psi(x) T(t) 
 $$
 
@@ -42,7 +42,7 @@ Moving $T(t)$ to the side,
 
 $$ 
 i \hbar \frac{1}{T(t)} \frac{\partial  T(t)}{\partial t} = 
-  \frac{1}{\psi(x)} \left( -\frac{\hbar}{2m} \frac{\partial^2}{\partial x^2} \psi(x) 
+  \frac{1}{\psi(x)} \left( -\frac{\hbar^2}{2m} \frac{\partial^2}{\partial x^2} \psi(x) 
 + V(x)  \psi(x)
 \right)
 $$
@@ -87,6 +87,13 @@ $$
  \hat{H} \psi_n(x) = E \psi_n(x)
 $$
 
+Though, one E value does not quite fit for everything.
+More precisely, there should be different E values for different $n$:
+
+$$ 
+ \hat{H} \psi_n(x) = E_n \psi_n(x)
+$$
+
 This is just simple harmonic motion
 
 \section{Time dependent solution}
@@ -119,14 +126,33 @@ This is just the general form and there are many many solutions that can fit thi
 
 \section{Combined solution}
 
+Recalling that:
+
+$$\Psi(x,t) = \psi_n (x) T(t)$$
+We can substitute back:
+
+$$\Psi(x,t) = \psi_n (x) \exp(-iE_n t/\hbar)$$
+
+And getting the combined equation, superposition to get the full set:
+
 $$\Psi(x,t) = \sum_n c_n(t) \psi_n (x) \exp(-iE_n t/\hbar)$$
 
 
 \section{on wave packets}
 We often see wave packets that represent smeared out particles, 
 But how does the wave packet "decay" from the centre spot?
+That means as a particle moves, we have the highest probability in centre of particle,
+but lower probability further away. It's not true radioactive decay in 
+that sense of the word, or that the particle disappears, it is just that the probability 
+gets lower the further we are from the particle. 
+
+This is much like a quantum tunnelling decaying proability effect. 
 
 The trick here is to use spectral analysis.
 
 If we have a proper wave packet shape, we can adjust the weights $c_n (t)$
+
+How can we make sense of this?
+Normally, strum Liouville equations are time independent...
+Even in heat conduction cases, we see exponential decay rather than wave packets with $c_n(t)$.
 \end{document}
