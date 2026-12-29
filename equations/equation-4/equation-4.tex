@@ -54,5 +54,24 @@ $$
 \ket{\Psi_s (t)} = U(t,0) \ket{\Psi_s(0)}
 $$
 
-Now, as derived from separation of variables, $U(t,0)$
+Now, as derived from separation of variables, $U(t,0) = \exp(-i\hat{H}t/\hbar)$
+
+To get to the Heisenberg picture, we can start with expectation values.
+Say for example we want the expected value of position, x.
+
+Classically,
+
+$$  \langle x \rangle = \int_0^\infty P(x) x   dx $$
+
+But with Born rule (square/conjugate of wavefn give probability):
+
+$$  \langle x \rangle = \int_{-\infty}^\infty \Psi^*(x,t) x \Psi(x,t)  dx $$
+
+In Bra-ket notation:
+
+$$  \langle x \rangle = \bra{\Psi_s(t)} x  \ket{\Psi_s(t)} $$
+
+Notably, the adjoint:
+
+$$ \ket{\Psi(t)}^\dagger =  \bra{\Psi(t)}  $$
 \end{document}
