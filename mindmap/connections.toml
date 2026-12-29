@@ -51,3 +51,7 @@ target = "library:concept/physics/quantum-physics/schrodinger-eqn/interaction-pr
 [[connection]]
 source = "library:concept/physics/quantum-physics/schrodinger-eqn/time-dependent-perturbation-theory"
 target = "library:concept/physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory"
+
+[[connection]]
+source = "library:concept/physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory"
+target = "library:concept/physics/quantum-physics/schrodinger-eqn/time-independent-hamiltonian/solution/product-solution-separate-variables/spectral-theory-of-self-adjoint-operators/adjoints/hermitian-adjoint-complex-conjugate-transpose-of-a"
