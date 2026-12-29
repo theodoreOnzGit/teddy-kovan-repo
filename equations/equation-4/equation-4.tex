@@ -1,0 +1,58 @@
+% Written in KOVAN. Compiles on its own: pdflatex <file>.tex
+\documentclass[varwidth=40em,border=10pt]{standalone}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\begin{document}
+\section{Schrodinger and Heisenberg Picture}
+
+We start with time dependent schrodinger equaiton
+$$ i \hbar \frac{d}{dt} \ket{\Psi_s(t)} = \hat{H}(t) \ket{\Psi_s(t)} $$
+
+Which, in 1D is basically,
+
+$$  
+i \hbar  \frac{\partial \Psi(x,t)}{\partial t}  = 
+- \left[
+	-\frac{\hbar^2}{2m} \frac{\partial^2}{\partial x^2} + V(x)
+\right]
+\Psi(x,t)
+$$
+
+Note that bra-ket notation doesn't specify 1D or 3D, it could be either. 
+This is abstracted away for us.
+
+\section{Motivation: State Transitions}
+For state transitions, we look to perturbation theory. Normally, things are fine and dandy if the 
+Hamiltonian is time indepedent. Easy to solve.
+
+$$ i \hbar \frac{d}{dt} \ket{\Psi_s(t)} = \hat{H} \ket{\Psi_s(t)} $$
+
+A time independent hamiltonian means the force fields acting on the wave are constant-ish (that's 
+my interpretation).
+
+
+But as we have particles interacting with nuclei, or nucleons de-exciting themselves, the states to 
+not stay constant. In these cases, the hamiltonians, the force forces acting on the particles, do not 
+remain constant. There is some initial state, some final state and some transition period.
+
+We want to find out what happens during this transition period. 
+
+For such things, we can think of hamiltonians being in one state before, and one state after. During 
+the transition state, we can think of the hamiltonian as:
+
+$$ \hat{H}(t) = \hat{H}(0) + \delta \hat{H}(t)  $$
+
+
+\section{Assumptions}
+Basically, if we have the hamiltonian time independent, and the Schrodinger equation is self adjoint,
+then we can express the solutions of schrodinger equation as orthonormal basis functions. This is 
+the self adjoint spectral theorem.
+
+\section{Schrodinger Picture to Heisenberg Picture}
+
+$$  
+\ket{\Psi_s (t)} = U(t,0) \ket{\Psi_s(0)}
+$$
+
+Now, as derived from separation of variables, $U(t,0)$
+\end{document}

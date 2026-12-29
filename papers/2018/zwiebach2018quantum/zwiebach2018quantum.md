@@ -57,13 +57,16 @@ This is specifically a time dependent perturbation
 # Annotation (p1) — perturbation applied to space independent part of schrodinger
 
 ```toml
-connections = ["6fb3e16cb35d"]
+connections = [
+    "6fb3e16cb35d",
+    "e2d95e481d88",
+]
 
 [kovan]
 id = "annotation-p1-perturbation-applied-to-space-independent-part-of-schrodinger"
 kind = "annotation"
 created = "2026-12-18T05:51:03Z"
-modified = "2026-12-18T08:33:51Z"
+modified = "2026-12-29T02:35:42Z"
 
 [source]
 page = 1

@@ -5,7 +5,7 @@
 id = "expectation-value-example"
 kind = "formula"
 created = "2026-12-28T07:49:49+00:00"
-modified = "2026-12-28T07:57:44+00:00"
+modified = "2026-12-29T02:14:00+00:00"
 file = "expectation-value-example.tex"
 ```
 

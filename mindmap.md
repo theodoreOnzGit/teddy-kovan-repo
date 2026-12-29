@@ -1792,3 +1792,18 @@ source = "artifact:zwiebach2018quantum#annotation-p1-chapter-4-time-dependent-pe
 target = "collection:physics/quantum-physics/schrodinger-eqn/time-dependent-perturbation-theory"
 kind = "supports"
 ```
+
+# relation: artifact:zwiebach2018quantum#annotation-p1-perturbation-applied-to-space-independent-part-of-schrodinger implements collection:physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory/interaction-picture
+
+```toml
+[kovan]
+id = "e2d95e481d88"
+kind = "relation"
+created = "2026-12-29T02:35:42Z"
+modified = "2026-12-29T02:35:42Z"
+
+[relation]
+source = "artifact:zwiebach2018quantum#annotation-p1-perturbation-applied-to-space-independent-part-of-schrodinger"
+target = "collection:physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory/interaction-picture"
+kind = "implements"
+```

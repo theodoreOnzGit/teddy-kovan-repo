@@ -1,0 +1,7 @@
+schema_version = 1
+id = "equation-4"
+kind = "equation"
+name = "Schrodinger and Heisenberg picture"
+
+[classification]
+topics = ["physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory/interaction-picture"]
