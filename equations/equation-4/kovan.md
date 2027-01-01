@@ -5,7 +5,7 @@
 id = "equation-4"
 kind = "formula"
 created = "2026-12-29T02:10:48+00:00"
-modified = "2027-01-01T12:13:36+00:00"
+modified = "2027-01-01T12:19:43+00:00"
 file = "equation-4.tex"
 ```
 
