@@ -1,0 +1,62 @@
+% Written in KOVAN. Compiles on its own: pdflatex <file>.tex
+\documentclass[varwidth=40em,border=10pt]{standalone}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\begin{document}
+\section{Bra-Ket notation}
+
+This represents a vector (column)
+$$\ket{\psi}$$
+
+For example, for real numbers a, b and c:
+$$\ket{\psi} = 
+\begin{pmatrix}
+a \\ 
+b \\
+c
+\end{pmatrix}
+$$
+
+And this represents a vector (row), sometimes known as 
+a dual vector:
+
+$$\bra{\psi}$$
+
+For example, if a,b and c are real numbers:
+$$\bra{\psi} = 
+\begin{pmatrix}
+a &
+b &
+c
+\end{pmatrix}
+$$
+
+\section{extension to complex numbers}
+
+This represents a vector (column)
+$$\ket{\psi}$$
+
+For example, for complex numbers a, b and c:
+$$\ket{\psi} = 
+\begin{pmatrix}
+a \\ 
+b \\
+c
+\end{pmatrix}
+$$
+
+And this represents a vector (row), sometimes known as 
+a dual vector, note that in this case,
+we necessarily have complex conjugates:
+
+$$\bra{\psi}$$
+
+For example, if a,b and c are complex numbers:
+$$\bra{\psi} = 
+\begin{pmatrix}
+a^* &
+b^* &
+c^*
+\end{pmatrix}
+$$
+\end{document}

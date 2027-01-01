@@ -1,0 +1,7 @@
+schema_version = 1
+id = "bra-ket-dirac-notation"
+kind = "equation"
+name = "Bra-Ket Dirac Notation"
+
+[classification]
+topics = ["physics/quantum-physics/schrodinger-eqn/bra-ket-notation"]
