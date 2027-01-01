@@ -1,0 +1,124 @@
+% Written in KOVAN. Compiles on its own: pdflatex <file>.tex
+\documentclass[varwidth=40em,border=10pt]{standalone}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\begin{document}
+\section{On the U and order reversal}
+
+Matrices are not commutative, unlike scalars.
+That's why the order matters, especially in bra-ket 
+notation where matrix multiplication 
+order matters. In this regard, the transposing 
+effect is reflected by the reverasal of the matrix 
+multiplication.
+
+Consider:
+
+$$
+\begin{pmatrix}
+a & b \\
+c & d \\
+\end{pmatrix}
+\begin{pmatrix}
+\alpha \\ 
+\beta
+\end{pmatrix}
+= 
+\begin{pmatrix}
+a \alpha + b\beta \\ 
+c \alpha + d\beta 
+\end{pmatrix}
+$$
+
+Now let's transpose the system
+
+$$
+\begin{pmatrix}
+a \alpha + b\beta \\ 
+c \alpha + d\beta 
+\end{pmatrix}^T
+= 
+\begin{pmatrix}
+a \alpha + b\beta &
+c \alpha + d\beta 
+\end{pmatrix}^
+$$
+
+Now, this can only be done by reversing 
+the order of multiplication
+
+
+$$
+\left[
+	\begin{pmatrix}
+	a & b \\
+	c & d \\
+	\end{pmatrix}
+	\begin{pmatrix}
+	\alpha \\ 
+	\beta
+	\end{pmatrix}
+	\right]^T
+= 
+\begin{pmatrix}
+a \alpha + b\beta \\ 
+c \alpha + d\beta 
+\end{pmatrix}^T
+$$
+
+
+$$
+\begin{pmatrix}
+\alpha &&
+\beta
+\end{pmatrix}
+\begin{pmatrix}
+a & c \\
+b & d \\
+\end{pmatrix}
+= 
+\begin{pmatrix}
+a \alpha + b\beta &
+c \alpha + d\beta 
+\end{pmatrix}
+$$
+
+Now, we can extend this to hermitian adjoints,
+which are complex conjugate transposes:
+
+
+$$
+\left[
+	\begin{pmatrix}
+	a & b \\
+	c & d \\
+	\end{pmatrix}
+	\begin{pmatrix}
+	\alpha \\ 
+	\beta
+	\end{pmatrix}
+	\right]^\dagger
+= 
+\begin{pmatrix}
+a \alpha + b\beta \\ 
+c \alpha + d\beta 
+\end{pmatrix}^\dagger
+$$
+
+
+$$
+\begin{pmatrix}
+\alpha^* &&
+\beta^*
+\end{pmatrix}
+\begin{pmatrix}
+a^* & c^* \\
+b^* & d^* \\
+\end{pmatrix}
+= 
+\begin{pmatrix}
+a^* \alpha^* + b^*\beta^* &
+c^* \alpha^* + d^*\beta^*
+\end{pmatrix}
+$$
+\end{document}

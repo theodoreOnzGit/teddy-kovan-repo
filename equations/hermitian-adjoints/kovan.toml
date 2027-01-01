@@ -1,0 +1,7 @@
+schema_version = 1
+id = "hermitian-adjoints"
+kind = "equation"
+name = "Hermitian Adjoints"
+
+[classification]
+topics = ["physics/quantum-physics/schrodinger-eqn/interaction-probability/perturbation-theory/interaction-picture"]
