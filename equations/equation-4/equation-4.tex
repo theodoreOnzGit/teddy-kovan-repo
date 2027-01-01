@@ -113,6 +113,44 @@ linear algebra.
 
 So, using this, we can transform:
 $$  \langle x \rangle = \bra{\Psi_s(t)} x  \ket{\Psi_s(t)} $$
+
 Into:
-$$  \langle x \rangle = \bra{\Psi_s(t)} x  \ket{\Psi_s(t)} $$
+$$  
+\langle x \rangle = 
+\bra{\Psi_s(0)} U^\dagger(t)  x U(t) \ket{\Psi_s(0)} 
+$$
+
+This also works generally for any variable, doesn't 
+have to be x. Can be momentum, energy 
+etc. Zwiebach uses the notation $\hat{A}_s$ to denote variables 
+in the schrodinger picture.
+
+$$  
+\langle \hat{A}_s \rangle = 
+\bra{\Psi_s(0)} U^\dagger(t)  \hat{A}_s U(t) \ket{\Psi_s(0)} 
+$$
+
+Zwiebach then defines the heisenberg picture 
+as:
+
+\begin{equation}
+\hat{A}_H = U^\dagger(t)  \hat{A}_s U(t) 
+\end{equation}
+
+It is customary to write this as:
+
+
+
+$$  
+\langle \hat{A}_s \rangle = 
+\langle A \rangle_t = 
+\bra{\Psi_s(0)} U^\dagger(t)  \hat{A}_s U(t) \ket{\Psi_s(0)} 
+$$
+
+Or using the Heisenberg picture:
+
+$$  
+\langle A \rangle_t = 
+\bra{\Psi_s(0)} \hat{A}_H \ket{\Psi_s(0)} 
+$$
 \end{document}
